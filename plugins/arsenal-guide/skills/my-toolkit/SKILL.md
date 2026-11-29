@@ -78,6 +78,11 @@ tools so they'd be used.
   now (user's choice); pointing the domains at the sites is a future step.
   Don't buy, transfer or change DNS without the user's OK.
 - Website reviews: ~/ClaudeWork/website-review
+- **Every website job, before showing the user anything:** load and run the
+  **taste-skill** check (does it look AI-made or templated?) and the
+  **impeccable** audit on the result, fix what they find (keep the user's
+  colors, fonts, layout and title unless they say yes), and report what they
+  found. No exceptions, even when the prompt doesn't mention them.
 
 ## Books and comparable titles (verified Nov 2026)
 **The Guilty Parties** is the user's publishing company (The Guilty Parties
