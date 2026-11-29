@@ -22,6 +22,12 @@ them**, then tell the user which ones you used:
 - Animation craft: `emil-design` skills (`animate`, `choreograph`)
 - Typography and design polish: `impeccable:impeccable`, `design-kit` skills
 - Voice: `arsenal-guide:my-voice-setup`
+Also invoke `task-observer:task-observer` at the start of every task session.
+Its workspace folder is `~/ClaudeWork` (log: `~/ClaudeWork/skill-observations/log.md`).
+Log every correction the user makes (e.g. "too slow", "no sound on the
+typing", "never cut the explosion") so the arsenal can be improved from it.
+The arsenal's skills live in the user's GitHub repo, not on the Mac, so propose
+improvements in the log instead of editing installed plugin files.
 Don't work from memory or a generic "polish" idea. The user loaded these
 tools so they'd be used.
 

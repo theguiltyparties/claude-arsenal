@@ -1,0 +1,7 @@
+{
+  "name": "task-observer",
+  "version": "2.0.0",
+  "description": "Task Observer (One Skill to Rule Them All) by Eoghan Henn / rebelytics.com: watches your work, logs corrections and preferences, and proposes new skills and improvements to existing ones.",
+  "author": {"name": "Eoghan Henn", "url": "https://rebelytics.com"},
+  "license": "CC-BY-4.0"
+}
