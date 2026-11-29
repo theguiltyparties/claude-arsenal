@@ -64,7 +64,7 @@ tools so they'd be used.
 
 ## Websites
 - Portfolio: https://markbrandstetter.eicp.io/. Contact email
-  **mkbrandstetter@gmail.com**. On the portfolio website the title is **CREATIVE STORYTELLER** only
+  **mkbrandstetter@gmail.com**. On the portfolio website the title is **VISUAL STORYTELLER** only
   (for now). Never "Video Editor & Director". The resume's titles stay as
   they are; don't change the resume.
 - The Guilty Parties: https://guiltypartiespublishers.eicp.io/. Contact email
