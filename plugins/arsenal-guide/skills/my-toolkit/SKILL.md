@@ -17,6 +17,7 @@ them**, then tell the user which ones you used:
   (read its HARD RULES first)
 - Ads and promos (SHIFT): `motion-kit:premium-commercial-style`
 - Editing, conform, sound mix and exports: `ffmpeg-skill:ffmpeg-skill`
+- Watching footage, references and your own drafts: `video-eyes:eyes`
 - Upscaling, slow-mo, cut-outs, depth: `free-ai-kit:local-ai-tools`
 - Animation craft: `emil-design` skills (`animate`, `choreograph`)
 - Typography and design polish: `impeccable:impeccable`, `design-kit` skills
@@ -141,6 +142,12 @@ tools so they'd be used.
 | Hooks, captions, CTAs, TikTok/Reels/Shorts scripts, post ideas | **social-kit** (Vyral skills) |
 | Launch plans, positioning, marketing copy, content calendars, outreach | **marketing-team** (Ink, Buzz, Pitch) |
 | SEO: keywords, competitors, backlinks, site audits, rankings | **openseo** (free allowance on openseo.so; **ask before** anything beyond it, since extra data is pay-as-you-go) |
+| **Watch a video** (review an edit, study a reference like the Vox video, measure pacing/cuts/loudness, find moments) | **video-eyes** (`eyes` CLI, local). Use it to check every draft against its reference before showing the user |
+| Website/UI that must not look AI-made | **hallmark** (skip its Together AI step: paid) |
+| Explainer illustrations of machines and systems | **anatomy** |
+| Instagram (Reels, captions, carousels, plans, DMs) | **instagram-agent** (plus social-kit) |
+| YouTube (scripts, titles + thumbnails, retention, Shorts, SEO) | **youtube-agent** (plus social-kit) |
+| Writing code | **ponytail** (only if installed) |
 | Polish or critique an existing design | **impeccable** (`/impeccable polish`, `audit`, `critique`) |
 | Animation, motion, gestures, UI polish | **emil-design** skills |
 | Brand identity, brand voice, slides, design systems, Figma | **design-kit** |

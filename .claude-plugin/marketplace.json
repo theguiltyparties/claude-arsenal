@@ -10,7 +10,7 @@
     {
       "name": "arsenal-guide",
       "source": "./plugins/arsenal-guide",
-      "version": "1.13.2",
+      "version": "1.14.0",
       "category": "productivity",
       "description": "Tells Claude what tools you have and how your voice setup works, so it picks the right one without being reminded. Install this everywhere."
     },
@@ -118,6 +118,48 @@
       "version": "1.0.30",
       "category": "marketing",
       "description": "OpenSEO: keyword research, competitor research, backlinks, site audits, rank tracking and AI visibility through the OpenSEO MCP. Free to try on openseo.so; data beyond the free allowance is pay-as-you-go."
+    },
+    {
+      "name": "video-eyes",
+      "source": "./plugins/video-eyes",
+      "version": "1.0.0",
+      "category": "media",
+      "description": "Lets Claude WATCH videos locally (Claude Eyes): contact sheets, word-exact search of speech and on-screen text, zoom, and measured editing DNA (cuts per minute, shot lengths, captions, loudness, palette) to match a reference or check an edit. Needs its free CLI on the Mac."
+    },
+    {
+      "name": "hallmark",
+      "source": "./plugins/hallmark",
+      "version": "2.0.0",
+      "category": "design",
+      "description": "Hallmark: anti-AI-slop design skill for websites and UI. Free; its optional Together AI image step needs a paid key and is skipped."
+    },
+    {
+      "name": "anatomy",
+      "source": "./plugins/anatomy",
+      "version": "1.0.0",
+      "category": "design",
+      "description": "Anatomy: interactive isometric illustrations of real machines and systems as polished SVG with optional WebGL. Needs Node.js 20.10+ and Chrome."
+    },
+    {
+      "name": "instagram-agent",
+      "source": "./plugins/instagram-agent",
+      "version": "1.0.0",
+      "category": "marketing",
+      "description": "13 Instagram skills: Reels from scored hook formulas, viral research, caption linter, carousels, stories, profile, weekly plan, comments, DMs, repurposing, audits, humanizer."
+    },
+    {
+      "name": "youtube-agent",
+      "source": "./plugins/youtube-agent",
+      "version": "1.0.0",
+      "category": "marketing",
+      "description": "11 YouTube skills: scripts from scored hooks, title + thumbnail linter, edit decision list, retention reader, Shorts cutter, chapters, SEO, comments, plan, audit, virality engine."
+    },
+    {
+      "name": "ponytail",
+      "source": "./plugins/ponytail",
+      "version": "5.3.3",
+      "category": "development",
+      "description": "Ponytail: lazy-senior-dev coding mode (simplest code that works). For coding projects only; its hooks log a task row after every turn."
     }
   ]
 }

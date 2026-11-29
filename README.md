@@ -122,6 +122,29 @@ From every-app/open-seo (MIT). 9 SEO skills plus the OpenSEO MCP
 rank tracking, AI visibility. Free to try with an openseo.so account; SEO data
 beyond the free allowance is pay-as-you-go (DataForSEO), so Claude asks first.
 
+### `video-eyes`
+Claude Eyes (moritzkremb/claude-eyes, MIT): lets Claude watch videos locally:
+index, contact sheets, transcript and on-screen text search, zoom, and
+"editing DNA" (cuts per minute, shot lengths, captions, loudness, palette) to
+copy a reference or check an edit. Needs its free CLI: `uv tool install
+git+https://github.com/moritzkremb/claude-eyes` (or pipx), then `eyes setup --fix`.
+
+### `hallmark`
+Nutlope/hallmark (MIT): anti-AI-slop design skill. The optional Together AI
+comp step needs a paid API key, so it's skipped under the free-only rule.
+
+### `anatomy`
+wheresryan22/anatomy (MIT): interactive isometric SVG illustrations of real
+machines and systems. Needs Node.js 20.10+ and Chrome.
+
+### `instagram-agent` and `youtube-agent`
+Jakeschincariol (MIT): 13 Instagram skills and 11 YouTube skills (hooks,
+captions, scripts, titles and thumbnails, retention, Shorts, plans, audits).
+
+### `ponytail`
+DietrichGebert/ponytail (MIT): simplest-code mode for coding projects. Its
+hooks log a row per turn to `~/.config/ponytail`. Install only if you code.
+
 ## Install
 
 ### Claude Code (terminal / desktop / IDE)
@@ -140,6 +163,11 @@ beyond the free allowance is pay-as-you-go (DataForSEO), so Claude asks first.
 /plugin install social-kit@arsenal
 /plugin install marketing-team@arsenal
 /plugin install openseo@arsenal
+/plugin install video-eyes@arsenal
+/plugin install hallmark@arsenal
+/plugin install anatomy@arsenal
+/plugin install instagram-agent@arsenal
+/plugin install youtube-agent@arsenal
 /plugin install impeccable@arsenal
 /plugin install taste-skill@arsenal
 /plugin install emil-design@arsenal
@@ -200,6 +228,12 @@ Skills are copied unchanged from these upstream repos:
 | vyralcontent/content-skills | 349e495 | MIT |
 | tonone-ai marketing-team (tons-of-skills-marketplace) | 1.9.1 | MIT |
 | every-app/open-seo (plugins/openseo) | 6f68494 | MIT |
+| moritzkremb/claude-eyes (skill) | a540961 | MIT |
+| Nutlope/hallmark (skills/hallmark) | 04977e1 | MIT |
+| wheresryan22/anatomy | 1482e84 | MIT |
+| Jakeschincariol/instagram-agent-skill | d03c56b | MIT |
+| Jakeschincariol/youtube-agent-skill | a2feb21 | MIT |
+| DietrichGebert/ponytail | ebd8654 | MIT |
 | HKUDS/CLI-Anything (cli-hub-meta-skill and plugin copied) | 34f5195 | Apache-2.0 |
 
 Full license texts are in `licenses/`.

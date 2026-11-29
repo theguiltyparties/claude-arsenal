@@ -1,0 +1,6 @@
+{
+  "name": "video-eyes",
+  "version": "1.0.0",
+  "description": "Lets Claude watch videos locally: index, skim contact sheets, search what was said or shown, zoom into moments, and measure editing DNA (pacing, captions, loudness, palette) to match a reference or check an edit.",
+  "license": "MIT"
+}

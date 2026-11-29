@@ -1,0 +1,6 @@
+{
+  "name": "anatomy",
+  "version": "1.0.0",
+  "description": "Interactive isometric illustrations of real machines and complex systems as polished SVG, with optional WebGL shaders and 3D. Needs Node.js 20.10+ and Chrome.",
+  "license": "MIT"
+}
