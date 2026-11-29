@@ -126,6 +126,14 @@ the Diary; The Frantic House. Sold on Amazon.
   of "taste", restraint or an old notes file. If you think it should be
   quieter or cut, **ask first** and do what the user says. Never present
   your own creative preference as already decided.
+- **Decisions need a clear yes in chat.** An answer picked or pre-filled on a
+  question card, or a list Claude suggested, is not the user's decision. Read
+  lists back in plain words and save them as **suggestions** until the user
+  explicitly confirms. Never label anything "owner-supplied" or "agreed"
+  without that.
+- **One session per project.** Before editing a shared project (OpenSEO,
+  the arsenal, a video), check that another Claude session isn't editing it,
+  and tell the user if one is.
 - **Sound design is a must on every video.** Never leave a big story moment
   (explosion, crash, reveal, impact) silent or "tasteful-quiet" unless the
   user asks for that. Build layered SFX for it and let the key hit punch
