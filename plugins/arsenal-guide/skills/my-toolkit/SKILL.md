@@ -70,6 +70,25 @@ tools so they'd be used.
   Don't buy, transfer or change DNS without the user's OK.
 - Website reviews: ~/ClaudeWork/website-review
 
+## Books and comparable titles (verified Nov 2026)
+Books: LORDS; The Heartland Menagerie; Base Notes series (EAU DE SATYRE, EAU DE
+RAPTOR) written as **Zephyr Knight** (don't publicly link the pen name to the
+user's real name unless they say so); The REM Extraction Clinic; The Girl in
+the Diary; The Frantic House. Sold on Amazon.
+- **LORDS: agreed comps (locked Nov 17), used in the book description
+  only, never in keywords:** S. A. Cosby (*Blacktop Wasteland*), Dennis
+  Lehane, Richard Price, *Trainspotting* (Irvine Welsh), *Fight Club* (Chuck
+  Palahniuk). Cut: *Less Than Zero*, *The Basketball Diaries*, *The Outsiders*.
+- **No agreed comps yet** for Heartland Menagerie, Base Notes, The REM
+  Extraction Clinic, The Girl in the Diary or The Frantic House. Any names
+  used for them so far (e.g. Katee Robert, Opal Reyne, Kathryn Moon, Courtney
+  Summers, Karen M. McManus, Jeanne Ryan, Libba Bray, Ruby Dixon) are
+  **Claude's suggestions, not the user's decisions**. Label them as suggestions
+  and get approval before using them publicly or locking them.
+- Web copy rules: dark, witty, cinematic; no spoilers; no explicit wording; no
+  AI-sounding phrases.
+- OpenSEO project: "Guilty Parties Publishers" (US English).
+
 ## Ongoing projects (in ~/ClaudeWork; originals stay in ~/Downloads)
 - **MOX is ON HOLD** (user's decision). Don't work on it unless the user asks.
 - **MOX** (`~/ClaudeWork/MOX`, from `~/Downloads/_MOX`): MOX International
