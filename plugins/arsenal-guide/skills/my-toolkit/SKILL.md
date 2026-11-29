@@ -85,6 +85,9 @@ tools so they'd be used.
   **impeccable** audit on the result, fix what they find (keep the user's
   colors, fonts, layout and title unless they say yes), and report what they
   found. No exceptions, even when the prompt doesn't mention them.
+- **Every website job also checks every size** before showing the user:
+  375, 768, 1024, 1280, 1440 and 1920 wide, plus 125% and 150% browser
+  zoom. Nothing may overlap or be cut off at any of them.
 
 ## Books and comparable titles (verified Nov 2026)
 **The Guilty Parties** is the user's publishing company (The Guilty Parties
