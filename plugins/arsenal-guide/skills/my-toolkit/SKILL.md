@@ -10,6 +10,11 @@ won't remember tool names. Choose the right tool yourself, say in one plain
 sentence which one you're using, and give step-by-step instructions in plain
 words whenever they must click or type anything.
 
+## Language
+Write in **American English** (color, license, prioritized, organize, gray,
+center), in chat, reports, captions, scripts and on-screen text, unless the
+user asks otherwise.
+
 ## For every video job: load the skills first (mandatory)
 Before planning or editing any video, **invoke these skills by name and follow
 them**, then tell the user which ones you used:
