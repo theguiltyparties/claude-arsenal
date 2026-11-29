@@ -67,6 +67,8 @@ tools so they'd be used.
   **mkbrandstetter@gmail.com**. On the portfolio website the title is **VISUAL STORYTELLER** only
   (for now). Never "Video Editor & Director". The resume's titles stay as
   they are; don't change the resume.
+  The portfolio's availability label reads "Available for senior creative
+  video roles". The user still wants video roles.
 - The Guilty Parties: https://guiltypartiespublishers.eicp.io/. Contact email
   **theguiltypartiesllc@gmail.com**.
 - The user did **not** create their IMDb listings and doesn't treat them as
