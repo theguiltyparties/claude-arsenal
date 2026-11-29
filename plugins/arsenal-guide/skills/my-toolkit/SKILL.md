@@ -63,8 +63,16 @@ tools so they'd be used.
   may ask the user to sign in again.
 
 ## Websites
-- Portfolio: https://markbrandstetter.eicp.io/
-- The Guilty Parties (books/publishing): https://guiltypartiespublishers.eicp.io/
+- Portfolio: https://markbrandstetter.eicp.io/. Contact email
+  **mkbrandstetter@gmail.com**. The user's titles: **Creative Director, Visual Storyteller, Creative
+  Storyteller**. Use only these. Never use "Video Editor" or "Director" as
+  a title; the user is moving forward, not backward.
+- The Guilty Parties: https://guiltypartiespublishers.eicp.io/. Contact email
+  **theguiltypartiesllc@gmail.com**.
+- The user did **not** create their IMDb listings and doesn't treat them as
+  theirs. Don't suggest IMDb.
+- **Do what's asked.** Don't add unrequested to-dos for the user (opt-out
+  forms, extra accounts, outside chores). Answer clearly and do the work.
 - The user **owns the domains theguiltyparties.com** (at GoDaddy, currently
   a holding page) **and markbrandstetter.com**. The sites stay on eicp.io for
   now (user's choice); pointing the domains at the sites is a future step.
@@ -72,10 +80,14 @@ tools so they'd be used.
 - Website reviews: ~/ClaudeWork/website-review
 
 ## Books and comparable titles (verified Nov 2026)
-Books: LORDS; The Heartland Menagerie; Base Notes series (EAU DE SATYRE, EAU DE
-RAPTOR) written as **Zephyr Knight** (don't publicly link the pen name to the
-user's real name unless they say so); The REM Extraction Clinic; The Girl in
-the Diary; The Frantic House. Sold on Amazon.
+**The Guilty Parties** is the user's publishing company (The Guilty Parties
+LLC). Its authors include **Mark Brandstetter**, **Zephyr Knight** (Base
+Notes series: EAU DE SATYRE, EAU DE RAPTOR; The REM Extraction Clinic) and
+**Ambrosia Key** (e.g. The Frantic House). All its authors belong on the
+publisher site. Don't suggest moving, hiding or separating any of them.
+Books include LORDS, The Heartland Menagerie, The Girl in the Diary and The
+Frantic House. Sold on Amazon only for now: every book gets a **Buy on Amazon**
+button linked to its own Amazon page, until the user sets up another store.
 - **LORDS: agreed comps (locked Nov 17), used in the book description
   only, never in keywords:** S. A. Cosby (*Blacktop Wasteland*), Dennis
   Lehane, Richard Price, *Trainspotting* (Irvine Welsh), *Fight Club* (Chuck
