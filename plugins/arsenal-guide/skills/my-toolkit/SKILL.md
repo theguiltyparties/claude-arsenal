@@ -62,6 +62,14 @@ tools so they'd be used.
 - The **Adobe** connector is Adobe's online tools, not these desktop apps. It
   may ask the user to sign in again.
 
+## Websites
+- Portfolio: https://markbrandstetter.eicp.io/
+- The Guilty Parties (books/publishing): https://guiltypartiespublishers.eicp.io/
+- The user **owns the domain theguiltyparties.com**. The sites stay on eicp.io
+  for now (user's choice); pointing the domain at the site is a future step.
+  Don't buy, transfer or change DNS without the user's OK.
+- Website reviews: ~/ClaudeWork/website-review
+
 ## Ongoing projects (in ~/ClaudeWork; originals stay in ~/Downloads)
 - **MOX is ON HOLD** (user's decision). Don't work on it unless the user asks.
 - **MOX** (`~/ClaudeWork/MOX`, from `~/Downloads/_MOX`): MOX International
