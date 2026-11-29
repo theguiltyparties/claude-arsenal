@@ -91,6 +91,16 @@ Books under them are published by The Guilty Parties and shown there as its
 authors (Zephyr Knight: Base Notes series EAU DE SATYRE, EAU DE RAPTOR; The
 REM Extraction Clinic. Ambrosia Key: e.g. The Frantic House). Settled. Never
 ask about them again, and don't move or hide them.
+
+**Amazon links (from the user, Nov 29 2026). Use these for every Buy on Amazon button:**
+- LORDS: https://www.amazon.com/dp/B0CKM3QRM3
+- THE FACE RULE: https://www.amazon.com/dp/B0GCPWPV2S
+- DARE.DEVIL: https://www.amazon.com/dp/B0GPGWL2TQ
+- THE FRANTIC HOUSE: https://www.amazon.com/dp/B0G8YSHL8T
+- THE GIRL IN THE DIARY: https://www.amazon.com/dp/B0G9B1YDTS
+- EAU DE SATYRE: https://www.amazon.com/dp/B0HPY57PSK
+- EAU DE RAPTOR: https://www.amazon.com/dp/B0HH8J647H
+- CLOWN TOWN: https://www.amazon.com/dp/B0HS687HYF (replaces the old B0C8QW595T)
 Books include LORDS, The Heartland Menagerie, The Girl in the Diary and The
 Frantic House. Sold on Amazon only for now: every book gets a **Buy on Amazon**
 button linked to its own Amazon page, until the user sets up another store.
