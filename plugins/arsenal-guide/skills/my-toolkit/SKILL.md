@@ -65,7 +65,7 @@ tools so they'd be used.
 ## Websites
 - Portfolio: https://markbrandstetter.eicp.io/. Contact email
   **mkbrandstetter@gmail.com**. The user's titles: **Creative Director, Visual Storyteller, Creative
-  Storyteller**. Use only these. Never use "Video Editor" or "Director" as
+  Storyteller**. Use only these. Never use "Video Editor" or "Video Editor & Director" as
   a title; the user is moving forward, not backward.
 - The Guilty Parties: https://guiltypartiespublishers.eicp.io/. Contact email
   **theguiltypartiesllc@gmail.com**.
