@@ -81,10 +81,11 @@ tools so they'd be used.
 
 ## Books and comparable titles (verified Nov 2026)
 **The Guilty Parties** is the user's publishing company (The Guilty Parties
-LLC). Its authors include **Mark Brandstetter**, **Zephyr Knight** (Base
-Notes series: EAU DE SATYRE, EAU DE RAPTOR; The REM Extraction Clinic) and
-**Ambrosia Key** (e.g. The Frantic House). All its authors belong on the
-publisher site. Don't suggest moving, hiding or separating any of them.
+LLC). **Zephyr Knight** and **Ambrosia Key** are the user's own pen names.
+Books under them are published by The Guilty Parties and shown there as its
+authors (Zephyr Knight: Base Notes series EAU DE SATYRE, EAU DE RAPTOR; The
+REM Extraction Clinic. Ambrosia Key: e.g. The Frantic House). Settled. Never
+ask about them again, and don't move or hide them.
 Books include LORDS, The Heartland Menagerie, The Girl in the Diary and The
 Frantic House. Sold on Amazon only for now: every book gets a **Buy on Amazon**
 button linked to its own Amazon page, until the user sets up another store.
