@@ -65,8 +65,9 @@ tools so they'd be used.
 ## Websites
 - Portfolio: https://markbrandstetter.eicp.io/
 - The Guilty Parties (books/publishing): https://guiltypartiespublishers.eicp.io/
-- The user **owns the domain theguiltyparties.com**. The sites stay on eicp.io
-  for now (user's choice); pointing the domain at the site is a future step.
+- The user **owns the domains theguiltyparties.com** (at GoDaddy, currently
+  a holding page) **and markbrandstetter.com**. The sites stay on eicp.io for
+  now (user's choice); pointing the domains at the sites is a future step.
   Don't buy, transfer or change DNS without the user's OK.
 - Website reviews: ~/ClaudeWork/website-review
 
@@ -83,7 +84,9 @@ the Diary; The Frantic House. Sold on Amazon.
   Extraction Clinic, The Girl in the Diary or The Frantic House. Any names
   used for them so far (e.g. Katee Robert, Opal Reyne, Kathryn Moon, Courtney
   Summers, Karen M. McManus, Jeanne Ryan, Libba Bray, Ruby Dixon) are
-  **Claude's suggestions, not the user's decisions**. Label them as suggestions
+  **Claude's suggestions, not the user's decisions**. (A Nov 29 session saved
+  10 such names to OpenSEO as "owner-supplied"; they're being re-marked
+  provisional.) Label them as suggestions
   and get approval before using them publicly or locking them.
 - Web copy rules: dark, witty, cinematic; no spoilers; no explicit wording; no
   AI-sounding phrases.
