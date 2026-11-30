@@ -79,6 +79,9 @@ tools so they'd be used.
   a holding page) **and markbrandstetter.com**. The sites stay on eicp.io for
   now (user's choice); pointing the domains at the sites is a future step.
   Don't buy, transfer or change DNS without the user's OK.
+- **Website work happens in one Code tab chat on the Mac (in ~/ClaudeWork)**,
+  which can see, edit, check and publish in one place. Don't relay it through
+  a cloud chat: copy-pasting prompts between chats doubled the work.
 - Website reviews: ~/ClaudeWork/website-review
 - **Both sites were rebuilt and published Nov 30 2026** (hosted on AweShell,
   the eicp.io host). Working files: ~/ClaudeWork/website-fix; upload copies:
