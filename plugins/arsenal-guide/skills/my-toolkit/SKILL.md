@@ -87,6 +87,19 @@ tools so they'd be used.
   types the password. Old uploads (guilty-v2.zip, index.html) kept as backup.
   Known limit: the portfolio's reel frame may not autoplay on iPhone/Safari;
   "Watch the Reel" plays it via Google Drive.
+- **On hold (user can't afford the usage yet). The website polish prompt,
+  ready to paste into the Code tab exactly as written:**
+  ```
+  Make these changes on both sites, keeping the Inter font:
+  1. "Available for Senior Creative Video Roles" label: bigger (14px) with tighter letter spacing. Keep my exact capitals.
+  2. Scrolling strip: stop it moving, lighten the words to #8a8a8e, and use normal upper and lower case.
+  3. Replace the orange glow around the buttons, reel frame and book covers with a plain dark shadow.
+  4. Remove the small labels above headings, like "FEATURED" above "THE SHOWREEL".
+  5. Small capital-letter text: change to normal upper and lower case.
+  6. Remove the 01–10 numbers from the work tiles and book cards.
+  7. Portfolio and publisher meta descriptions under 160 characters, publisher page title under 60 characters.
+  Keep everything else the same. Check every size and zoom. Send me before-and-after screenshots of both sites, and after my yes, publish both yourself like last time.
+  ```
 - **Every website job, before showing the user anything:** load and run the
   **taste-skill** check (does it look AI-made or templated?) and the
   **impeccable** audit on the result, fix what they find (keep the user's
