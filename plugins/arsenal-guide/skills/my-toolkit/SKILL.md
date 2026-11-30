@@ -101,7 +101,7 @@ tools so they'd be used.
   5. Small capital-letter text: change to normal upper and lower case.
   6. Remove the 01–10 numbers from the work tiles and book cards.
   7. Portfolio and publisher meta descriptions under 160 characters, publisher page title under 60 characters.
-  8. Publisher site first screen: move the Buy / Pre-order button to the right side, under the book cover, so it sits with the book it sells.
+  8. Publisher site first screen: move the Buy / Pre-order button to the right side of the screen. Keep it on the same line as "Explore our books", not under the book.
   Keep everything else the same. Check every size and zoom. Send me before-and-after screenshots of both sites, and after my yes, publish both yourself like last time.
   ```
 - **Every website job, before showing the user anything:** load and run the
