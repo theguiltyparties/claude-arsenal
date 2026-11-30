@@ -82,6 +82,8 @@ tools so they'd be used.
 - **Website work happens in one Code tab chat on the Mac (in ~/ClaudeWork)**,
   which can see, edit, check and publish in one place. Don't relay it through
   a cloud chat: copy-pasting prompts between chats doubled the work.
+- **The two sites are separate.** The portfolio never sells books: no Shop
+  section or Shop link. Books live only on The Guilty Parties site.
 - Website reviews: ~/ClaudeWork/website-review
 - **Both sites were rebuilt and published Nov 30 2026** (hosted on AweShell,
   the eicp.io host). Working files: ~/ClaudeWork/website-fix; upload copies:
@@ -106,7 +108,7 @@ tools so they'd be used.
   ```
 - **Every website job, before showing the user anything:** load and run the
   **taste-skill** check (does it look AI-made or templated?) and the
-  **impeccable** audit on the result, fix what they find (keep the user's
+  **impeccable** audit and the **unslop** audit on the result, fix what they find (keep the user's
   colors, fonts, layout and title unless they say yes), and report what they
   found. No exceptions, even when the prompt doesn't mention them.
 - **Every website job also checks every size** before showing the user:
@@ -255,6 +257,7 @@ button linked to its own Amazon page, until the user sets up another store.
 | YouTube (scripts, titles + thumbnails, retention, Shorts, SEO) | **youtube-agent** (plus social-kit) |
 | Writing code | **ponytail** (only if installed) |
 | Polish or critique an existing design | **impeccable** (`/impeccable polish`, `audit`, `critique`) |
+| Website or app looks AI-made ("slop") | **unslop** (`/unslop`): audits first, proposes a direction, then fixes spacing, color, icons, copy, type, layout, details, visuals, motion. Free only: never use its paid image generation (fal, Replicate, OpenAI images, Higgsfield) |
 | Animation, motion, gestures, UI polish | **emil-design** skills |
 | Brand identity, brand voice, slides, design systems, Figma | **design-kit** |
 | Find a free API / data source | **dev-kit: public-apis** |

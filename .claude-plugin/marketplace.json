@@ -10,7 +10,7 @@
     {
       "name": "arsenal-guide",
       "source": "./plugins/arsenal-guide",
-      "version": "1.17.6",
+      "version": "1.18.0",
       "category": "productivity",
       "description": "Tells Claude what tools you have and how your voice setup works, so it picks the right one without being reminded. Install this everywhere."
     },
@@ -167,6 +167,12 @@
       "version": "5.3.3",
       "category": "development",
       "description": "Ponytail: lazy-senior-dev coding mode (simplest code that works). For coding projects only; its hooks log a task row after every turn."
+    },
+    {
+      "name": "unslop",
+      "source": "./plugins/unslop",
+      "version": "1.0.0",
+      "description": "Turns AI-looking websites and app screens into a designed interface (audit first, then fixes). By Damir Sokolovsky, CC BY 4.0."
     }
   ]
 }
