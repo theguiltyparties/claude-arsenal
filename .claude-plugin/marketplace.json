@@ -10,7 +10,7 @@
     {
       "name": "arsenal-guide",
       "source": "./plugins/arsenal-guide",
-      "version": "1.18.0",
+      "version": "1.19.0",
       "category": "productivity",
       "description": "Tells Claude what tools you have and how your voice setup works, so it picks the right one without being reminded. Install this everywhere."
     },
@@ -173,6 +173,12 @@
       "source": "./plugins/unslop",
       "version": "1.0.0",
       "description": "Turns AI-looking websites and app screens into a designed interface (audit first, then fixes). By Damir Sokolovsky, CC BY 4.0."
+    },
+    {
+      "name": "book-to-skill",
+      "source": "./plugins/book-to-skill",
+      "version": "2.0.1",
+      "description": "Turn a book or document you own into a Claude skill you can ask questions. By virgiliojr94, MIT."
     }
   ]
 }
