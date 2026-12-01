@@ -1,5 +1,5 @@
 {
   "name": "edit-kit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Edit raw talking-head footage into finished videos in six small jobs (cut, beat map, look, motion, B-roll/effects/sound, check), with a /make-my-video pipeline that stops for your OK after each step. Free local tools: faster-whisper, FFmpeg, Remotion, eyes."
 }

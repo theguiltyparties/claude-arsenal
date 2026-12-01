@@ -11,7 +11,7 @@ result of each, and **stop for the user's OK** before the next. Nothing gets bui
 the user hasn't seen.
 
 The user is not technical. Do the work yourself, explain results in plain words, never ask them to
-open a timeline or a terminal. Free tools only, so no paid APIs or credits.
+open a timeline or a terminal. Free tools only, except Higgsfield for AI B-roll clips (cost shown first).
 
 ## Before anything: folders and lessons
 

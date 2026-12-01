@@ -23,6 +23,7 @@ them**, then tell the user which ones you used:
 - Ads and promos (SHIFT): `motion-kit:premium-commercial-style`
 - Editing, conform, sound mix and exports: `ffmpeg-skill:ffmpeg-skill`
 - Watching footage, references and your own drafts: `video-eyes:eyes`
+- Editing raw talking-to-camera footage (YouTube, Shorts, Reels): `edit-kit:make-my-video`
 - Upscaling, slow-mo, cut-outs, depth: `free-ai-kit:local-ai-tools`
 - Animation craft: `emil-design` skills (`animate`, `choreograph`)
 - Typography and design polish: `impeccable:impeccable`, `design-kit` skills
@@ -59,6 +60,13 @@ tools so they'd be used.
   timeline, `.srt` captions, and separate voice, music, SFX and graphics layers.
 - **flow** local MCP connector = Google Flow/Veo video generation. It **uses
   paid credits**, so don't use it (free-only rule).
+- **Higgsfield**: the user says it is **always a possibility** (exception to the
+  free-only rule, Dec 1 2026). Use it for AI video clips when no real footage can
+  show something. It spends the user's credits, so: write the prompts, show the
+  list and the expected cost, make **one** clip first, and prefer real or free
+  footage when it fits. The Higgsfield connector here can only browse results,
+  check the balance and import Claude Motion files; it can't generate, so the user
+  runs prompts on higgsfield.ai (or Claude does it in the browser on their OK).
 - The **Adobe** connector is Adobe's online tools, not these desktop apps. It
   may ask the user to sign in again.
 
@@ -206,8 +214,8 @@ button linked to its own Amazon page, until the user sets up another store.
   push-ins, 2.5D parallax on stills (After Effects), and free business-licensed
   stock B-roll (MOX only if historically accurate). High-end transitions
   (whip, zoom-through, match cut, light leak, film burn, glitch), each synced
-  with a sound effect. **No paid AI video generation** (Flow, Veo, TopView,
-  Higgsfield).
+  with a sound effect. **No paid AI video generation** (Flow, Veo, TopView).
+  Higgsfield is the exception: allowed, with the cost shown first.
 - Before any full-quality render, show the user a fast **draft of the whole
   piece** (half resolution, draft quality, motion blur off). No partial
   15-second previews unless they ask for one.
@@ -238,6 +246,7 @@ button linked to its own Amazon page, until the user sets up another store.
 | Job | Use |
 |---|---|
 | Edit, cut, resize, caption, reframe video/audio, transitions, sound mixing; TikTok/Reels/YouTube exports | **ffmpeg-skill** (local, free) |
+| Edit raw talking-head footage into a finished video (cut, beat map, look, motion, B-roll, sound, check) | **edit-kit: make-my-video** (six jobs, stops for your OK after each) |
 | Ads, promos, product spots (SHIFT) | **motion-kit: premium-commercial-style** first (Lexus-level bar), then build in After Effects or Remotion |
 | Explainers, history and story videos (MOX) | **motion-kit: documentary-motion-style** first (the quality bar), then build GFX in **Remotion** or **After Effects**; FFmpeg only for assembly |
 | Motion graphics, kinetic text, title cards, logo stings | **Remotion** (motion-kit) or **After Effects** via the AfterEffects connector |
@@ -257,7 +266,7 @@ button linked to its own Amazon page, until the user sets up another store.
 | YouTube (scripts, titles + thumbnails, retention, Shorts, SEO) | **youtube-agent** (plus social-kit) |
 | Writing code | **ponytail** (only if installed) |
 | Polish or critique an existing design | **impeccable** (`/impeccable polish`, `audit`, `critique`) |
-| Website or app looks AI-made ("slop") | **unslop** (`/unslop`): audits first, proposes a direction, then fixes spacing, color, icons, copy, type, layout, details, visuals, motion. Free only: never use its paid image generation (fal, Replicate, OpenAI images, Higgsfield) |
+| Website or app looks AI-made ("slop") | **unslop** (`/unslop`): audits first, proposes a direction, then fixes spacing, color, icons, copy, type, layout, details, visuals, motion. Free only: never use its paid image generation (fal, Replicate, OpenAI images); Higgsfield is allowed |
 | Turn a book or document I own into a skill I can ask questions | **book-to-skill** (`/book-to-skill ~/path/book.pdf`). Then ask `/the-book-name <question>`. Only on files the user owns (their own books, books they bought). **Never set up its "search" mode (libgen-mcp): it pulls pirated books.** On this Intel Mac use the free extractors `pip3 install pypdf ebooklib beautifulsoup4 python-docx`; skip `docling` (too heavy) and `pdftotext` (needs Homebrew). Use only the official virgiliojr94 version, never the fake Leutenegger copy |
 | Animation, motion, gestures, UI polish | **emil-design** skills |
 | Brand identity, brand voice, slides, design systems, Figma | **design-kit** |

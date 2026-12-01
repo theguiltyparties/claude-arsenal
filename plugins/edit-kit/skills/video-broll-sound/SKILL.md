@@ -16,9 +16,12 @@ source in this order:
    Viewers want to see the exact page.
 3. **Free stock**: Pexels or Pixabay video (free licence, no attribution needed). Search, show the
    choices, download only what the user approves. Note the source URL in `work/broll/SOURCES.md`.
-4. **AI clip** only when nothing real can show it (e.g. "my business growing every month"). Use only free
-   options the user already has. Write the prompt list, show it, and make **one** clip first. One or two AI clips per
-   video feel better than one on every line. Real clips cost nothing and look real.
+4. **AI clip with Higgsfield** when nothing real can show it (e.g. "my business growing every month").
+   The user allows Higgsfield, but it spends their credits: write a Higgsfield prompt for each line, show
+   the list **and the expected cost** before making anything, then make **one** clip first to check.
+   (The Higgsfield connector can't generate; the user runs the prompts on higgsfield.ai, or Claude does it
+   in the browser on their OK. Use `ai-video-prompt-writer` for the prompts.) One or two AI clips per
+   video feel better than one on every line. If a real clip fits, use it: it costs nothing and looks real.
 
 Place B-roll so the voice continues underneath. Cut on the beat-map times, fade or cut in on a word.
 `free-ai-kit:local-ai-tools` helps with upscaling small clips or making smooth slow motion.

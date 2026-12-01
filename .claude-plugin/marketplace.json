@@ -10,7 +10,7 @@
     {
       "name": "arsenal-guide",
       "source": "./plugins/arsenal-guide",
-      "version": "1.19.0",
+      "version": "1.20.0",
       "category": "productivity",
       "description": "Tells Claude what tools you have and how your voice setup works, so it picks the right one without being reminded. Install this everywhere."
     },
@@ -38,7 +38,7 @@
     {
       "name": "edit-kit",
       "source": "./plugins/edit-kit",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "media",
       "description": "Edit raw talking-head footage into finished videos in six small jobs (cut, beat map, look, motion, B-roll/effects/sound, check) with /make-my-video, which stops for your OK after each. Free: faster-whisper, FFmpeg, Remotion, eyes."
     },
