@@ -26,6 +26,20 @@ rembg (MIT) cut-outs and Depth Anything V2 Small (Apache-2.0) depth maps, with
 a one-time `setup.sh` (checksums verified) and tested `cutout.py` / `depth.py`
 helpers. Installs into `~/ClaudeWork/.ai-tools`. About 1.5 GB.
 
+### `edit-kit`
+**make-my-video** runs six small jobs in order and stops for your OK after
+each: **video-cut** (sync check, word-level transcript with faster-whisper,
+retakes and pauses removed with FFmpeg, re-recorded lines swapped in),
+**video-beat-map** (graphics only on numbers, lists and things you can
+picture), **video-look** (a design system from 2–4 screenshots you love),
+**video-motion** (storyboard stills first, then one graphic, then the rest in
+Remotion), **video-broll-sound** (free B-roll, effects, voice cleanup, ducked
+music, -14 LUFS) and **video-check** (Claude watches the render with `eyes`
+and turns every note into a rule in `~/ClaudeWork/video-system/LESSONS.md`).
+Based on Duncan Rogoff's six-job method, rebuilt with free tools only.
+Needs FFmpeg, Python 3.10+, Node.js and `eyes`; faster-whisper installs into
+`~/ClaudeWork/.ai-tools/whisper-venv`.
+
 ### `design-kit`
 | Skill | Source | What it does |
 |---|---|---|

@@ -36,6 +36,13 @@
       "description": "Free local AI for video on an Intel Mac: Real-ESRGAN upscaling, RIFE slow motion, rembg cut-outs, Depth Anything V2 depth maps for 2.5D parallax."
     },
     {
+      "name": "edit-kit",
+      "source": "./plugins/edit-kit",
+      "version": "1.0.0",
+      "category": "media",
+      "description": "Edit raw talking-head footage into finished videos in six small jobs (cut, beat map, look, motion, B-roll/effects/sound, check) with /make-my-video, which stops for your OK after each. Free: faster-whisper, FFmpeg, Remotion, eyes."
+    },
+    {
       "name": "design-kit",
       "source": "./plugins/design-kit",
       "description": "Design skills: landing pages, Figma, design direction, design systems, HTML slides, brand voice and discovery, motion, accessibility.",
