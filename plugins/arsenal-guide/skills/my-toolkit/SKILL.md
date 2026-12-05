@@ -268,6 +268,7 @@ button linked to its own Amazon page, until the user sets up another store.
 | Polish or critique an existing design | **impeccable** (`/impeccable polish`, `audit`, `critique`) |
 | Website or app looks AI-made ("slop") | **unslop** (`/unslop`): audits first, proposes a direction, then fixes spacing, color, icons, copy, type, layout, details, visuals, motion. Free only: never use its paid image generation (fal, Replicate, OpenAI images); Higgsfield is allowed |
 | Turn a book or document I own into a skill I can ask questions | **book-to-skill** (`/book-to-skill ~/path/book.pdf`). Then ask `/the-book-name <question>`. Only on files the user owns (their own books, books they bought). **Never set up its "search" mode (libgen-mcp): it pulls pirated books.** On this Intel Mac use the free extractors `pip3 install pypdf ebooklib beautifulsoup4 python-docx`; skip `docling` (too heavy) and `pdftotext` (needs Homebrew). Use only the official virgiliojr94 version, never the fake Leutenegger copy |
+| Read or search the web, YouTube transcripts, Reddit, GitHub, RSS | **agent-reach**. **Read-only:** never log in with the user's cookies (X, LinkedIn, XiaoHongShu) and never post or comment: account-ban risk. Some sites need extra tools (yt-dlp, gh, mcporter); install only when needed |
 | Animation, motion, gestures, UI polish | **emil-design** skills |
 | Brand identity, brand voice, slides, design systems, Figma | **design-kit** |
 | Find a free API / data source | **dev-kit: public-apis** |
@@ -295,3 +296,19 @@ The user's tools live in their private GitHub repo
 there, then installed in Claude Code (`claude plugin marketplace update arsenal`
 and `claude plugin install <name>@arsenal`) and in Cowork (Plugins → Add →
 Manage marketplaces → sync, then install).
+
+## Free apps on the Mac (not skills; Claude installs one only when the user asks)
+Install by downloading the official Mac file from the project's own site or
+GitHub releases page and dragging it to Applications (no Homebrew on this Mac).
+The iMac is Intel, macOS Ventura 13.
+
+| App | What it's for | Cost | Works on this iMac? |
+|---|---|---|---|
+| **Upscayl** (upscayl/upscayl, upscayl.org) | Drag-and-drop AI photo upscaler, Topaz Gigapixel–style. Same engine as Real-ESRGAN in free-ai-kit, but with buttons. Use Upscayl for quick photo upscales; free-ai-kit for video frames and automated jobs | Free (AGPL) | Yes (macOS 12+) |
+| **LocalSend** (localsend/localsend) | AirDrop for any device: send files between iPhone, Android, Windows and the Mac on the same Wi-Fi | Free (Apache-2.0) | Yes |
+| **AppFlowy** (AppFlowy-IO/AppFlowy) | Free Notion alternative: notes, tasks, project boards; data stays on the Mac | Free (AGPL); paid cloud optional, don't use | Yes |
+| **Cap** (CapSoftware/Cap, cap.so) | Screen + camera recorder for polished demo videos with zooms. **The screen recorder to use** | Free for local recording; paid cloud sharing optional, don't use | Yes: use the **Intel** download; needs macOS 13.1+ |
+| **Recordly** (webadderallorg/Recordly) | Screen recorder for polished demos (auto zoom, cursor effects) | Free (AGPL) | **No: needs macOS 14 Sonoma.** Don't suggest it until the Mac is upgraded; use Cap |
+| OpenScreen (siddharthvaddem/openscreen) | Backup screen recorder if Cap doesn't suit | Free | macOS 13+; Intel support unconfirmed, test first |
+| **MoneyPrinterV2** (FujiwaraChoki/MoneyPrinterV2) | Python app that auto-makes YouTube Shorts and auto-posts to YouTube and X through the logged-in browser | Free with local Ollama (slow on Intel); its Gemini image key can cost money, so don't use it | Runs, slowly. **Don't set it up unless the user says yes. Never auto-post to the user's accounts:** mass auto-posting can get the channel or X account flagged as spam |
+
