@@ -143,7 +143,7 @@
     {
       "name": "hallmark",
       "source": "./plugins/hallmark",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "category": "design",
       "description": "Hallmark: anti-AI-slop design skill for websites and UI. Free; its optional Together AI image step needs a paid key and is skipped."
     },
@@ -184,7 +184,7 @@
     {
       "name": "book-to-skill",
       "source": "./plugins/book-to-skill",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "description": "Turn a book or document you own into a Claude skill you can ask questions. By virgiliojr94, MIT."
     },
     {

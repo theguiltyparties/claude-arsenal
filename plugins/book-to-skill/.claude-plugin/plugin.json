@@ -1,6 +1,6 @@
 {
   "name": "book-to-skill",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Turn a book or document you own (PDF, EPUB, DOCX, Markdown, HTML) into a Claude skill you can ask questions. By virgiliojr94, https://github.com/virgiliojr94/book-to-skill, MIT. Copied at commit 79b3fa6.",
   "author": { "name": "virgiliojr94", "url": "https://github.com/virgiliojr94" },
   "homepage": "https://github.com/virgiliojr94/book-to-skill",
