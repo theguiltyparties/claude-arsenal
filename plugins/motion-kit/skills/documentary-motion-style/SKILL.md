@@ -183,8 +183,11 @@ Fix the failures, re-render the preview, then show it, with the style bible
 and a short list of what's on screen.
 
 ## Free-only reminder
-No paid AI video generation (Flow, Veo, TopView, Higgsfield, MiniMax H3), no
-paid stock, no ElevenLabs credits. Skills that mention paid tools (fal.ai,
+**AI video order (user, Dec 6 2026): free first** (Wan 2.2 on Kaggle, Dreamina's
+120 free daily credits). **Then Higgsfield and Flow are allowed**, using the
+user's plan credits when they reset. Look at what the cut needs and choose
+accordingly. Show the expected credit cost first and make one clip before a batch.
+No TopView, no paid MiniMax H3, no paid stock, no ElevenLabs credits. Skills that mention paid tools (fal.ai,
 ElevenLabs, Descript, CapCut Pro) are reference only; use the free route.
 Free AI video clips: Wan 2.2 on Kaggle (no watermark, commercial OK) or the
 user's 120 free daily Dreamina credits. See my-toolkit.

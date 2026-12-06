@@ -114,7 +114,10 @@ light.**
 - 4:5 (Instagram feed) and 16:9 (YouTube/LinkedIn).
 - Thumbnail: product hero plus a 1–3 word hook.
 
-Free-only: no paid AI video generation (Flow, Veo, TopView, Higgsfield,
-MiniMax H3), no paid stock, no ElevenLabs credits. Free AI video clips: Wan 2.2
+**AI video order (user, Dec 6 2026): free first** (Wan 2.2 on Kaggle, Dreamina's
+120 free daily credits). **Then Higgsfield and Flow are allowed**, using the
+user's plan credits when they reset. Look at what the cut needs and choose
+accordingly. Show the expected credit cost first and make one clip before a batch.
+No TopView, no paid MiniMax H3, no paid stock, no ElevenLabs credits. Free AI video clips: Wan 2.2
 on Kaggle (no watermark, commercial OK) or the user's 120 free daily Dreamina
 credits. See my-toolkit.

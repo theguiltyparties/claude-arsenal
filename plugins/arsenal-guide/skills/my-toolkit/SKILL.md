@@ -58,10 +58,11 @@ tools so they'd be used.
   (ExtendScript/UXP, e.g. via `osascript`), or computer use (see the screen and
   click) in the desktop app. Otherwise hand off Premiere-ready files: an XML/EDL
   timeline, `.srt` captions, and separate voice, music, SFX and graphics layers.
-- **flow** local MCP connector = Google Flow/Veo video generation. It **uses
-  paid credits**, so don't use it (free-only rule).
-- **Higgsfield**: the user says it is **always a possibility** (exception to the
-  free-only rule, Dec 1 2026). Use it for AI video clips when no real footage can
+- **flow** local MCP connector = Google Flow/Veo video generation. **Allowed**
+  (user, Dec 6 2026) using the user's Flow credits when they reset; free routes
+  first. Show the credit cost first and make one clip before a batch.
+- **Higgsfield**: **allowed** (user, Dec 1 and Dec 6 2026), using the user's
+  credits when they reset; free routes first. Use it for AI video clips when no real footage can
   show something. It spends the user's credits, so: write the prompts, show the
   list and the expected cost, make **one** clip first, and prefer real or free
   footage when it fits. The Higgsfield connector here can only browse results,
@@ -214,8 +215,8 @@ button linked to its own Amazon page, until the user sets up another store.
   push-ins, 2.5D parallax on stills (After Effects), and free business-licensed
   stock B-roll (MOX only if historically accurate). High-end transitions
   (whip, zoom-through, match cut, light leak, film burn, glitch), each synced
-  with a sound effect. **No paid AI video generation** (Flow, Veo, TopView).
-  Higgsfield is the exception: allowed, with the cost shown first.
+  with a sound effect. AI video: free first, then **Higgsfield and Flow**
+  (user's credits, when they reset), cost shown first. No TopView.
 - Before any full-quality render, show the user a fast **draft of the whole
   piece** (half resolution, draft quality, motion blur off). No partial
   15-second previews unless they ask for one.
@@ -239,7 +240,9 @@ button linked to its own Amazon page, until the user sets up another store.
      720p: tests only. **Never self-host H3:** its license reportedly bans local
      use in the US/EU/UK, and it's a 33B model.
   5. Hugging Face free ZeroGPU: about 5 GPU-minutes a day, a tiny test at most.
-  Never pay for generation without asking (Higgsfield: allowed, cost shown first).
+  6. **Higgsfield and Flow**: allowed after the free routes, using the user's
+     credits when they reset. Pick per cut what it needs; cost shown first.
+  Nothing else paid without asking.
 - **Voices: the user decides per project. Never swap a project's voice
   without asking.**
   - **MOX: keep Lily's voice** (the existing ElevenLabs "Lily" takes in the
