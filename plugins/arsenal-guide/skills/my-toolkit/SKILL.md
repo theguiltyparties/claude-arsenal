@@ -58,16 +58,12 @@ tools so they'd be used.
   (ExtendScript/UXP, e.g. via `osascript`), or computer use (see the screen and
   click) in the desktop app. Otherwise hand off Premiere-ready files: an XML/EDL
   timeline, `.srt` captions, and separate voice, music, SFX and graphics layers.
-- **flow** local MCP connector = Google Flow/Veo video generation. **Allowed**
-  (user, Dec 6 2026) using the user's Flow credits when they reset; free routes
-  first. Show the credit cost first and make one clip before a batch.
-- **Higgsfield**: **allowed** (user, Dec 1 and Dec 6 2026), using the user's
-  credits when they reset; free routes first. Use it for AI video clips when no real footage can
-  show something. It spends the user's credits, so: write the prompts, show the
-  list and the expected cost, make **one** clip first, and prefer real or free
-  footage when it fits. The Higgsfield connector here can only browse results,
-  check the balance and import Claude Motion files; it can't generate, so the user
-  runs prompts on higgsfield.ai (or Claude does it in the browser on their OK).
+- **Flow (Google Flow/Veo connector) and Higgsfield: never start or plan
+  creation in them** (user, Dec 6 2026). Everything is built with the arsenal
+  (see "The creation stack" below). Use either one only if the user personally
+  asks for it in that project, naming the tool; then show the credit cost and
+  make one clip first. The Higgsfield connector here can only browse results,
+  check the balance and import Claude Motion files.
 - The **Adobe** connector is Adobe's online tools, not these desktop apps. It
   may ask the user to sign in again.
 
@@ -269,8 +265,9 @@ button linked to its own Amazon page, until the user sets up another store.
   push-ins, 2.5D parallax on stills (After Effects), and free business-licensed
   stock B-roll (MOX only if historically accurate). High-end transitions
   (whip, zoom-through, match cut, light leak, film burn, glitch), each synced
-  with a sound effect. AI video: free first, then **Higgsfield and Flow**
-  (user's credits, when they reset), cost shown first. No TopView.
+  with a sound effect. Build it with the arsenal; free AI clips only for shots
+  that can't be built or filmed. Never Flow, Higgsfield or TopView unless the
+  user asks for one by name.
 - Before any full-quality render, show the user a fast **draft of the whole
   piece** (half resolution, draft quality, motion blur off). No partial
   15-second previews unless they ask for one.
@@ -294,9 +291,9 @@ button linked to its own Amazon page, until the user sets up another store.
      720p: tests only. **Never self-host H3:** its license reportedly bans local
      use in the US/EU/UK, and it's a 33B model.
   5. Hugging Face free ZeroGPU: about 5 GPU-minutes a day, a tiny test at most.
-  6. **Higgsfield and Flow**: allowed after the free routes, using the user's
-     credits when they reset. Pick per cut what it needs; cost shown first.
-  Nothing else paid without asking.
+  Use these only for a shot that can't be built (Remotion, After Effects,
+  photos, parallax) or filmed. Never start creation in Flow or Higgsfield;
+  nothing paid without the user asking by name.
 - **Voices: the user decides per project. Never swap a project's voice
   without asking.**
   - **MOX: keep Lily's voice** (the existing ElevenLabs "Lily" takes in the
@@ -370,6 +367,26 @@ The user's tools live in their private GitHub repo
 there, then installed in Claude Code (`claude plugin marketplace update arsenal`
 and `claude plugin install <name>@arsenal`) and in Cowork (Plugins → Add →
 Manage marketplaces → sync, then install).
+
+## The creation stack (use this, in this order; no paid generators)
+The arsenal is enough for compelling videos and images, cinematic sound design
+and motion graphics. Build with it:
+1. **Plan and quality bar:** motion-kit `premium-commercial-style` (ads, SHIFT)
+   or `documentary-motion-style` (Vox/MOX). Study references with video-eyes.
+2. **Motion graphics and kinetic type:** Remotion (motion-kit + the official
+   Remotion skills) or After Effects via its connector (plus AEJuice packs);
+   emil-design for how motion should feel.
+3. **Editing real footage:** edit-kit `make-my-video` (cut, beat map, look,
+   motion, B-roll, sound, check); ffmpeg-skill for assembly and exports.
+4. **Images and stills:** free-ai-kit (Real-ESRGAN upscales, rembg cut-outs,
+   Depth Anything 2.5D parallax, RIFE slow motion), Upscayl, Photoshop via the
+   Adobe connector, anatomy for explainer illustrations.
+5. **Sound design (the most important layer):** layered SFX from the AEJuice
+   library and free commercial sources (Pixabay, Freesound CC0, Sonniss GDC
+   bundles), edit-kit `video-broll-sound`, the mix targets in
+   documentary-motion-style; VoiceStudio for voice.
+6. **AI clips only when a shot can't be built or filmed:** Wan 2.2 on Kaggle
+   (free, no watermark), Dreamina's free daily credits.
 
 ## Free apps on the Mac (not skills; Claude installs one only when the user asks)
 Install by downloading the official Mac file from the project's own site or

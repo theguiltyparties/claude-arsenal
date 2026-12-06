@@ -10,7 +10,7 @@
     {
       "name": "arsenal-guide",
       "source": "./plugins/arsenal-guide",
-      "version": "1.24.0",
+      "version": "1.24.1",
       "category": "productivity",
       "description": "Tells Claude what tools you have and how your voice setup works, so it picks the right one without being reminded. Install this everywhere."
     },
@@ -24,7 +24,7 @@
     {
       "name": "motion-kit",
       "source": "./plugins/motion-kit",
-      "version": "1.3.3",
+      "version": "1.3.4",
       "category": "media",
       "description": "High-end motion graphics: Remotion, a Vox/MOX documentary style guide and a Lexus-level premium commercial style guide, each with sound-design, mix and QA standards."
     },
