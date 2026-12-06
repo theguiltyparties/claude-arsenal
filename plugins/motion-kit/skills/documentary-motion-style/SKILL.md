@@ -186,3 +186,5 @@ and a short list of what's on screen.
 No paid AI video generation (Flow, Veo, TopView, Higgsfield, MiniMax H3), no
 paid stock, no ElevenLabs credits. Skills that mention paid tools (fal.ai,
 ElevenLabs, Descript, CapCut Pro) are reference only; use the free route.
+Free AI video clips: Wan 2.2 on Kaggle (no watermark, commercial OK) or the
+user's 120 free daily Dreamina credits. See my-toolkit.

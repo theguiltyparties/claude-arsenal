@@ -115,4 +115,6 @@ light.**
 - Thumbnail: product hero plus a 1–3 word hook.
 
 Free-only: no paid AI video generation (Flow, Veo, TopView, Higgsfield,
-MiniMax H3), no paid stock, no ElevenLabs credits.
+MiniMax H3), no paid stock, no ElevenLabs credits. Free AI video clips: Wan 2.2
+on Kaggle (no watermark, commercial OK) or the user's 120 free daily Dreamina
+credits. See my-toolkit.

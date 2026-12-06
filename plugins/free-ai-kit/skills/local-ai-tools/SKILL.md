@@ -101,4 +101,5 @@ large; delete the `f/`, `up/` and `s/` folders when done).
 
 ## Not here, on purpose
 AI video or image generation (Wan, LTX, Hunyuan, MiniMax H3, Flux, SDXL) can't
-run usefully on this iMac. See my-toolkit.
+run usefully on this iMac. The free route is Wan 2.2 on Kaggle's free GPUs, or
+the user's free daily Dreamina credits. See my-toolkit.

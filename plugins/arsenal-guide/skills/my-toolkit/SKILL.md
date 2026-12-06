@@ -219,11 +219,27 @@ button linked to its own Amazon page, until the user sets up another store.
 - Before any full-quality render, show the user a fast **draft of the whole
   piece** (half resolution, draft quality, motion blur off). No partial
   15-second previews unless they ask for one.
-- **Local AI video generators (MiniMax H3, Wan, Hunyuan, LTX and the like)
-  can't run on this iMac**: no NVIDIA GPU, too little disk, and MiniMax H3's
-  licence reportedly excludes the US/EU/UK. Don't try. Use the free punch-in,
-  parallax, After Effects and stock-footage approach instead. Revisit only if
-  the user gets an NVIDIA PC.
+- **AI video generation can't run on this iMac** (no NVIDIA GPU). The free
+  routes, best first (researched Dec 2026):
+  1. **Wan 2.2 on Kaggle**: the default free generator for real, usable clips.
+     Wan 2.1/2.2 are Apache 2.0: free, **commercial use allowed, no
+     watermark**. A free Kaggle account (phone-verified) gives about 30 GPU
+     hours a week on T4 GPUs. Community notebooks run ComfyUI + Wan 2.2 there
+     (e.g. estepaoscar/ComfyUI-Kaggle with Wan 2.2 TI2V 5B, kayas881/WanGP-Kaggle).
+     Use the 5B model, or 14B as a Q4/Q5 GGUF, to fit the T4. Slow: many
+     minutes per 5-second clip. Set it up in a Code tab chat when the user asks.
+  2. **Dreamina (CapCut)**: the user has **120 free credits a day** at
+     dreamina.capcut.com (video generation). Good for quick daily clips. Check
+     watermark and commercial-use terms before using a clip in final work.
+  3. **Wan app (create.wan.video)**: free daily check-in credits for the newest
+     Wan models (2.5+, closed). Free downloads are **watermarked, 720p**, and
+     commercial rights are on paid plans: idea tests only.
+  4. **MiniMax H3 (Hailuo 3.0)**: free only as trial credits (hailuoai.video
+     new-user credits that expire fast; Krea's small daily credits). Watermarked,
+     720p: tests only. **Never self-host H3:** its license reportedly bans local
+     use in the US/EU/UK, and it's a 33B model.
+  5. Hugging Face free ZeroGPU: about 5 GPU-minutes a day, a tiny test at most.
+  Never pay for generation without asking (Higgsfield: allowed, cost shown first).
 - **Voices: the user decides per project. Never swap a project's voice
   without asking.**
   - **MOX: keep Lily's voice** (the existing ElevenLabs "Lily" takes in the
