@@ -238,6 +238,27 @@ button linked to its own Amazon page, until the user sets up another store.
   aberration, noise displacement, rough edges), `@remotion/three` (3D camera
   moves on stills using Depth Anything depth maps), `@remotion/transitions`
   and `@remotion/motion-blur`.
+- **AEJuice library (paid, owned):** `~/Documents/AEJuice` (4.8 GB; PPro, V2,
+  FinalCutPro). Ready media to use first for flashes and transitions: Light
+  Swipe Transitions (mp4, 4K, screen-blend over the cut), Burning Film and
+  Burning Paper overlays, Film Textures (35mm grain), Free Lens Textures, and
+  Sound Effects Pro (`1.02/(Footage)`: boom, hit, whoosh_hit, large_whoosh).
+  Many files are iCloud placeholders (`.name.icloud`): `brctl download` them.
+  The `.mogrt` packs (Seamless, Glitch, Liquid transitions) need Premiere or AE.
+- **Camera moves on stills (until real video exists), pick per shot; never a
+  plain slow push on every image:**
+  snap zoom (crash zoom in 3 to 4 frames, then hold or drift), whip pan
+  (horizontal, motion blur, into the next shot), whip tilt (vertical), dolly in
+  and dolly out (depth parallax), truck left and right (lateral parallax),
+  pedestal up and down, orbit or arc (camera swings around the subject in 3D
+  depth), dutch angle (roll 5 to 12 degrees, can roll during the shot),
+  push-in with roll, rack focus (blur near or far using the depth map), vertigo
+  (dolly zoom: move in while widening), handheld shake (small, breathing),
+  impact shake on hits, speed ramp (fast into slow), reveal from black
+  (nearest surfaces light first), low angle and high angle (tilt the camera
+  under or over the subject), match cut and zoom-through into the next shot.
+  Kastor and other hero faces get the dynamic ones: snap zooms, whips, dutch
+  rolls, impact shakes.
 - The user's Chrome saves downloads to `/Volumes/LACIE SHARE`, not ~/Downloads.
 - Goal for both: a modern, slick upgrade layer: GFX, transitions, kinetic and
   word-by-word captions, sound design, a stronger 3-second hook, and
