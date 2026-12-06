@@ -206,6 +206,39 @@ button linked to its own Amazon page, until the user sets up another store.
   (explosion, crash, reveal, impact) silent or "tasteful-quiet" unless the
   user asks for that. Build layered SFX for it and let the key hit punch
   (still ≤ −1 dBTP).
+- **The user's sound-effects library (use it first, every video).** Always
+  search the Mac for the word **"cinematic"** (file and folder names, including
+  iCloud placeholders `.<name>.icloud`; download those with `brctl download`).
+  The user has approved these files for use, including the ones downloaded
+  from YouTube and the packs with no license note:
+  - `~/Desktop/ReelMusic:Sound/`: Trailer Construction (slams, risers, dark
+    atmos), PB free cinematic sounds, RS Horror pack, glitch, ambient, explosion
+    packs, bass drop, and YouTube SFX videos ("Cinematic Strikes", "10 Free
+    Cinematic Whoosh", "15 FREE Cinematic Sound Effects (Opener)", "Free
+    Cinematic Sound Effect Pack", transition and swoosh packs).
+  - `~/Desktop/AdobePremiere /JPMorgan/SFX/`: **KILLGXXD SFX PREVIEW SOUNDS**
+    (IMPACT, DARK HIT, SAVAGE HIT, DOOMED, IT'S TOO LATE, SUB ZERO SWOOSH...),
+    **More SFX** (Flash Frame Heavy/Lite, Reverse Wind, Big drum, Glass break,
+    Kick Sub), **Swoosh Sounds [Lewi Pilgrim]**.
+  - `~/Documents/AEJuice/*/Sound Effects Free`, `~/Music/Music/Media.localized/Music/`
+    (Sound Ideas, Premiumbeat.com).
+  Claude can't hear: map each file's hits by loudness and tone before placing
+  them, align the loudest moment to the picture frame, and never use bells or
+  tings on dark trailers.
+- **YouTube reference videos:** the user keeps YouTube videos to use as
+  style references. Ask for the links (or the folder) at the start of a video
+  job and study them with video-eyes before designing.
+- **Still-to-motion and GFX, before anything generic:** Flow favorites
+  (hearted images in the Flow project's Favorites filter) are the user's shot
+  picks; After Effects scripted through `osascript ... DoScriptFile` plus
+  `aerender` (full effects: CC Burn Film, Roughen Edges, Turbulent Displace,
+  Fractal Noise grain) when the AE MCP panel isn't open; Adobe Fonts through
+  the Adobe connector (free with Creative Cloud); Remotion 4.0.5xx with
+  `@remotion/effects` (light leak, glow, shine, starburst, zoom blur, chromatic
+  aberration, noise displacement, rough edges), `@remotion/three` (3D camera
+  moves on stills using Depth Anything depth maps), `@remotion/transitions`
+  and `@remotion/motion-blur`.
+- The user's Chrome saves downloads to `/Volumes/LACIE SHARE`, not ~/Downloads.
 - Goal for both: a modern, slick upgrade layer: GFX, transitions, kinetic and
   word-by-word captions, sound design, a stronger 3-second hook, and
   9:16 / 4:5 / 16:9 versions with thumbnails.
@@ -256,8 +289,9 @@ button linked to its own Amazon page, until the user sets up another store.
 - Licence note (tell the user once, then follow their call): the ElevenLabs
   takes may not be cleared for business use if they were made on the free
   plan.
-- Sound effects or music of unknown origin (e.g. downloaded from YouTube): swap
-  them for free business-licensed ones (Pixabay, Freesound CC0).
+- Sound effects from the user's own library above are approved by the user
+  (Dec 6 2026), including YouTube downloads. Music of unknown origin: tell the
+  user once, then follow their call.
 - The iMac has limited free disk space (about 21 GB). Check before big renders
   and clean up temp files.
 
