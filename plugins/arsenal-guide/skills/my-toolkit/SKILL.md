@@ -411,6 +411,12 @@ Tools to know (not plugins; Claude installs on the Mac when needed):
 - **awesome-claude-video-skills** (zhuyansen): a catalog of 180 video repos, security-graded. Use it to find more tools; check license and cost before adding any.
 - **MotionClone** (LPengYang, ICLR 2025): AI motion transfer research code. **Needs an NVIDIA GPU: can't run on this iMac**; possible on Kaggle's free GPUs. For copying a reference's motion as graphics, use HyperFrames `reverse-any-video` instead.
 
+## Keeping the arsenal installed (rule for whoever edits this repo)
+arsenal-guide lists every arsenal plugin (except ponytail) as a dependency, so installing or updating
+arsenal-guide installs everything. **Whenever a plugin is added to the arsenal, add its name to
+`dependencies` in plugins/arsenal-guide/.claude-plugin/plugin.json and bump arsenal-guide's version.**
+On the Mac, the arsenal marketplace has auto-update on, so new plugins arrive by themselves.
+
 ## Free apps on the Mac (not skills; Claude installs one only when the user asks)
 Install by downloading the official Mac file from the project's own site or
 GitHub releases page and dragging it to Applications (no Homebrew on this Mac).

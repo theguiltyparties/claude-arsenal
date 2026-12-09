@@ -10,9 +10,9 @@
     {
       "name": "arsenal-guide",
       "source": "./plugins/arsenal-guide",
-      "version": "1.26.1",
+      "version": "2.0.0",
       "category": "productivity",
-      "description": "Tells Claude what tools you have and how your voice setup works, so it picks the right one without being reminded. Install this everywhere."
+      "description": "Installs the whole arsenal and tells Claude what each tool does. Install this one plugin to get everything."
     },
     {
       "name": "task-observer",
