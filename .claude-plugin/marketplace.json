@@ -10,7 +10,7 @@
     {
       "name": "arsenal-guide",
       "source": "./plugins/arsenal-guide",
-      "version": "1.26.0",
+      "version": "1.26.1",
       "category": "productivity",
       "description": "Tells Claude what tools you have and how your voice setup works, so it picks the right one without being reminded. Install this everywhere."
     },
@@ -234,6 +234,12 @@
       "source": "./plugins/threejs-skills",
       "version": "1.0.0",
       "description": "Three.js 3D scene skills."
+    },
+    {
+      "name": "blender-mcp",
+      "source": "./plugins/blender-mcp",
+      "version": "2.5.2",
+      "description": "Claude builds 3D scenes in Blender (needs the free Blender app). Telemetry off."
     }
   ]
 }

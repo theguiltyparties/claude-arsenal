@@ -21,7 +21,7 @@ Read the `my-toolkit` skill too (rules, voices, free-only, "The creation stack")
 | Raw talking-head phone take to a finished vertical reel | **ghost-editor** (or edit-kit `make-my-video` for the full six-job pipeline) |
 | Long video to several shorts with captions | **shorts-maker** |
 | Edit real footage end to end (cut, beat map, look, motion, B-roll, sound, check) | **edit-kit: make-my-video** |
-| 3D scenes and objects | **threejs-skills** (in HyperFrames/Remotion) or **Blender MCP** (install Blender first) |
+| 3D scenes and objects | **threejs-skills** (in HyperFrames/Remotion) or **blender-mcp** (first run its `blender-setup` skill) |
 | How motion should feel (timing, easing, choreography) | **lottie-motion-design**, **emil-design** |
 | Upscale, cut-outs, depth parallax, slow motion | **free-ai-kit** |
 | Voice | VoiceStudio (`my-voice-setup`) |

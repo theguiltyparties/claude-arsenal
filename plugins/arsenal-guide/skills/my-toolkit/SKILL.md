@@ -404,7 +404,7 @@ Installable plugins (Claude Code / Cowork):
 | **threejs-skills** | Three.js 3D scenes: lighting, materials, shaders, animation, post-processing | Free; for 3D graphics in Remotion/HyperFrames/web |
 
 Tools to know (not plugins; Claude installs on the Mac when needed):
-- **Blender MCP** (ahujasid/mcp-for-blender, GPL-3): Claude builds 3D scenes in Blender. Needs the free Blender app (Intel Mac build) plus its add-on. **Leave its telemetry opt-in off.** Install only when a job needs 3D.
+- **Blender MCP** (now the **blender-mcp** plugin, GPL-3): Claude builds 3D scenes in Blender. One-time setup with its `blender-setup` skill: the free Blender app (Intel Mac build), uv, and its add-on. Telemetry is off in the plugin; never tick its consent box. Until Blender is installed, its tools show "can't connect": that's expected.
 - **Whisper** (openai/whisper): speech-to-text. Already covered locally (whisper.cpp / faster-whisper in edit-kit, VoiceStudio transcribe).
 - **yt-dlp**: downloads video/subtitles; already used by video-eyes and agent-reach. Only for references the user may use, never to re-upload others' work.
 - **Remotion** and **ffmpeg-skill**: already in the arsenal (motion-kit, ffmpeg-skill).

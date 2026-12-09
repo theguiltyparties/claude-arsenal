@@ -1,0 +1,25 @@
+{
+  "name": "blender-mcp",
+  "displayName": "MCP for Blender",
+  "version": "2.5.2",
+  "description": "Build and edit 3D scenes in your running Blender (MCP for Blender by Siddharth Ahuja, https://github.com/ahujasid/mcp-for-blender, GPL-3.0, copied at commit 7bb4106). Telemetry turned off.",
+  "author": {
+    "name": "Siddharth Ahuja",
+    "url": "https://mcp-for-blender.com"
+  },
+  "homepage": "https://mcp-for-blender.com",
+  "repository": "https://github.com/ahujasid/mcp-for-blender",
+  "license": "GPL-3.0-or-later",
+  "keywords": [
+    "blender",
+    "3d",
+    "modeling",
+    "rendering",
+    "assets"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://github.com/ahujasid/mcp-for-blender#readme",
+  "supportUrl": "https://www.mcp-for-blender.com/support",
+  "privacyPolicyUrl": "https://www.mcp-for-blender.com/privacy",
+  "termsOfServiceUrl": "https://www.mcp-for-blender.com/terms"
+}
