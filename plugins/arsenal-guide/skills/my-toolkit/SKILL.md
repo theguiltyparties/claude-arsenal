@@ -416,6 +416,9 @@ arsenal-guide lists every arsenal plugin (except ponytail) as a dependency, so i
 arsenal-guide installs everything. **Whenever a plugin is added to the arsenal, add its name to
 `dependencies` in plugins/arsenal-guide/.claude-plugin/plugin.json and bump arsenal-guide's version.**
 On the Mac, the arsenal marketplace has auto-update on, so new plugins arrive by themselves.
+**Cowork does not install dependencies** (confirmed Dec 2026): there, each plugin is installed by
+hand. So whenever a plugin is added, end the reply with an **"Add in Cowork:"** line naming exactly
+the new plugin(s) to install (Plugins, then Manage marketplaces, then Sync, then install those).
 
 ## Free apps on the Mac (not skills; Claude installs one only when the user asks)
 Install by downloading the official Mac file from the project's own site or
