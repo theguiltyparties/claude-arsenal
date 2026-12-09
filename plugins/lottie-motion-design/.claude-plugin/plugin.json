@@ -1,0 +1,10 @@
+{
+  "name": "lottie-motion-design",
+  "version": "1.0.0",
+  "description": "LottieFiles motion design principles: timing, easing, choreography, Disney's animation principles. By LottieFiles, https://github.com/LottieFiles/motion-design-skill. Copied at commit d77a9fc.",
+  "author": {
+    "name": "LottieFiles",
+    "url": "https://github.com/LottieFiles"
+  },
+  "homepage": "https://github.com/LottieFiles/motion-design-skill"
+}

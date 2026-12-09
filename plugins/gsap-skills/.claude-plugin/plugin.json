@@ -1,0 +1,10 @@
+{
+  "name": "gsap-skills",
+  "version": "1.0.0",
+  "description": "Official GSAP (GreenSock) animation skills: timelines, ScrollTrigger, plugins, React, performance. By greensock, https://github.com/greensock/gsap-skills. Copied at commit aed9cfd.",
+  "author": {
+    "name": "greensock",
+    "url": "https://github.com/greensock"
+  },
+  "homepage": "https://github.com/greensock/gsap-skills"
+}

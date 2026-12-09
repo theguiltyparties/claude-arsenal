@@ -1,0 +1,10 @@
+{
+  "name": "hyperframes",
+  "version": "0.10.25",
+  "description": "HyperFrames by HeyGen: write HTML, render MP4 video. Motion graphics, GSAP animation, captions, audio-reactive visuals, reverse-engineer a reference video. Free, renders locally. By heygen-com, https://github.com/heygen-com/hyperframes. Copied at commit ac281ee.",
+  "author": {
+    "name": "heygen-com",
+    "url": "https://github.com/heygen-com"
+  },
+  "homepage": "https://github.com/heygen-com/hyperframes"
+}

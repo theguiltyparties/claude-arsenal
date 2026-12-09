@@ -1,0 +1,10 @@
+{
+  "name": "threejs-skills",
+  "version": "1.0.0",
+  "description": "Three.js 3D skills: scenes, lighting, materials, shaders, animation, post-processing, React Three Fiber. By CloudAI-X, https://github.com/CloudAI-X/threejs-skills. Copied at commit 0e18186.",
+  "author": {
+    "name": "CloudAI-X",
+    "url": "https://github.com/CloudAI-X"
+  },
+  "homepage": "https://github.com/CloudAI-X/threejs-skills"
+}

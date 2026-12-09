@@ -374,10 +374,13 @@ and motion graphics. Build with it:
 1. **Plan and quality bar:** motion-kit `premium-commercial-style` (ads, SHIFT)
    or `documentary-motion-style` (Vox/MOX). Study references with video-eyes.
 2. **Motion graphics and kinetic type:** Remotion (motion-kit + the official
-   Remotion skills) or After Effects via its connector (plus AEJuice packs);
-   emil-design for how motion should feel.
+   Remotion skills), HyperFrames + gsap-skills, or After Effects via its
+   connector (plus AEJuice packs); motion-skills for explainers, charts and
+   lower thirds; lottie-motion-design and emil-design for how motion should
+   feel; threejs-skills or Blender MCP for 3D.
 3. **Editing real footage:** edit-kit `make-my-video` (cut, beat map, look,
-   motion, B-roll, sound, check); ffmpeg-skill for assembly and exports.
+   motion, B-roll, sound, check), ghost-editor for talking-head reels,
+   shorts-maker to cut long videos into shorts; ffmpeg-skill for assembly.
 4. **Images and stills:** free-ai-kit (Real-ESRGAN upscales, rembg cut-outs,
    Depth Anything 2.5D parallax, RIFE slow motion), Upscayl, Photoshop via the
    Adobe connector, anatomy for explainer illustrations.
@@ -387,6 +390,26 @@ and motion graphics. Build with it:
    documentary-motion-style; VoiceStudio for voice.
 6. **AI clips only when a shot can't be built or filmed:** Wan 2.2 on Kaggle
    (free, no watermark), Dreamina's free daily credits.
+
+## Video, motion and 3D add-ons (added Dec 9 2026; all free)
+Installable plugins (Claude Code / Cowork):
+| Plugin | What it's for | Rules |
+|---|---|---|
+| **hyperframes** (HeyGen) | Write HTML, render MP4: motion graphics, captions, audio-reactive visuals, slideshows; `reverse-any-video` rebuilds a reference video's motion. An alternative to Remotion | **Render locally only.** Never `hyperframes cloud render` (HeyGen billing). Turn its telemetry off (`npx hyperframes telemetry`). Needs Node, FFmpeg, Chrome |
+| **gsap-skills** (GreenSock, official) | Correct GSAP animation: timelines, easing, ScrollTrigger. Pairs with HyperFrames and websites | Free |
+| **lottie-motion-design** (LottieFiles) | Motion principles: timing, easing, choreography, Disney's 12 principles | Free; reference for any animation |
+| **motion-skills** (iart.ai) | Explainers, kinetic typography, animated charts, infographics, lower thirds, talking-head B-roll, Remotion, art direction | Transcripts: local whisper.cpp, **not** its ElevenLabs fallback |
+| **shorts-maker** (Claude Shorts) | Long video to vertical shorts: AI picks segments, Remotion animated captions, face tracking | Uses faster-whisper on CPU here (no NVIDIA): slow but works. Free Python packages only |
+| **ghost-editor** | Raw talking-head phone take to finished vertical reel: best takes, pause trims, captions, motion scenes, SFX, B-roll; 19 styles | Voices: VoiceStudio, **not** its ElevenLabs route. Its Gemini B-roll/analysis needs a Gemini API key: free tier only, ask first |
+| **threejs-skills** | Three.js 3D scenes: lighting, materials, shaders, animation, post-processing | Free; for 3D graphics in Remotion/HyperFrames/web |
+
+Tools to know (not plugins; Claude installs on the Mac when needed):
+- **Blender MCP** (ahujasid/mcp-for-blender, GPL-3): Claude builds 3D scenes in Blender. Needs the free Blender app (Intel Mac build) plus its add-on. **Leave its telemetry opt-in off.** Install only when a job needs 3D.
+- **Whisper** (openai/whisper): speech-to-text. Already covered locally (whisper.cpp / faster-whisper in edit-kit, VoiceStudio transcribe).
+- **yt-dlp**: downloads video/subtitles; already used by video-eyes and agent-reach. Only for references the user may use, never to re-upload others' work.
+- **Remotion** and **ffmpeg-skill**: already in the arsenal (motion-kit, ffmpeg-skill).
+- **awesome-claude-video-skills** (zhuyansen): a catalog of 180 video repos, security-graded. Use it to find more tools; check license and cost before adding any.
+- **MotionClone** (LPengYang, ICLR 2025): AI motion transfer research code. **Needs an NVIDIA GPU: can't run on this iMac**; possible on Kaggle's free GPUs. For copying a reference's motion as graphics, use HyperFrames `reverse-any-video` instead.
 
 ## Free apps on the Mac (not skills; Claude installs one only when the user asks)
 Install by downloading the official Mac file from the project's own site or

@@ -10,7 +10,7 @@
     {
       "name": "arsenal-guide",
       "source": "./plugins/arsenal-guide",
-      "version": "1.24.1",
+      "version": "1.25.0",
       "category": "productivity",
       "description": "Tells Claude what tools you have and how your voice setup works, so it picks the right one without being reminded. Install this everywhere."
     },
@@ -192,6 +192,48 @@
       "source": "./plugins/agent-reach",
       "version": "1.0.0",
       "description": "Lets Claude read and search the web, YouTube transcripts, Reddit, GitHub and RSS. Read-only use. By EdisonChenAI, MIT."
+    },
+    {
+      "name": "hyperframes",
+      "source": "./plugins/hyperframes",
+      "version": "0.10.25",
+      "description": "HyperFrames by HeyGen: write HTML, render MP4. Motion graphics, captions, audio-reactive visuals, rebuild a reference video. Free, local render."
+    },
+    {
+      "name": "gsap-skills",
+      "source": "./plugins/gsap-skills",
+      "version": "1.0.0",
+      "description": "Official GSAP (GreenSock) animation skills."
+    },
+    {
+      "name": "lottie-motion-design",
+      "source": "./plugins/lottie-motion-design",
+      "version": "1.0.0",
+      "description": "LottieFiles motion design principles: timing, easing, choreography."
+    },
+    {
+      "name": "shorts-maker",
+      "source": "./plugins/shorts-maker",
+      "version": "1.0.0",
+      "description": "Claude Shorts: long video to vertical shorts with animated captions."
+    },
+    {
+      "name": "ghost-editor",
+      "source": "./plugins/ghost-editor",
+      "version": "1.0.0",
+      "description": "Raw talking-head take to finished vertical reel, 19 styles."
+    },
+    {
+      "name": "motion-skills",
+      "source": "./plugins/motion-skills",
+      "version": "2.0.0",
+      "description": "iart.ai motion graphics skills: explainers, kinetic type, charts, lower thirds, B-roll."
+    },
+    {
+      "name": "threejs-skills",
+      "source": "./plugins/threejs-skills",
+      "version": "1.0.0",
+      "description": "Three.js 3D scene skills."
     }
   ]
 }

@@ -1,0 +1,10 @@
+{
+  "name": "shorts-maker",
+  "version": "1.0.0",
+  "description": "Long video to shorts: AI picks the best segments, Remotion animated captions, face tracking, audio-aware cuts. By AgriciDaniel, https://github.com/AgriciDaniel/claude-shorts. Copied at commit a369fad.",
+  "author": {
+    "name": "AgriciDaniel",
+    "url": "https://github.com/AgriciDaniel"
+  },
+  "homepage": "https://github.com/AgriciDaniel/claude-shorts"
+}

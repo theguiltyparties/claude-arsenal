@@ -1,0 +1,10 @@
+{
+  "name": "ghost-editor",
+  "version": "1.0.0",
+  "description": "Raw talking-head take in, finished vertical reel out: best takes, pause trims, captions, motion scenes, sound effects, B-roll. 19 styles. By kurbaitaev, https://github.com/kurbaitaev/ghost-editor. Copied at commit 68584c7.",
+  "author": {
+    "name": "kurbaitaev",
+    "url": "https://github.com/kurbaitaev"
+  },
+  "homepage": "https://github.com/kurbaitaev/ghost-editor"
+}
