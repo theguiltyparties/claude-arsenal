@@ -10,7 +10,7 @@
     {
       "name": "arsenal-guide",
       "source": "./plugins/arsenal-guide",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "category": "productivity",
       "description": "Installs the whole arsenal and tells Claude what each tool does. Install this one plugin to get everything."
     },

@@ -420,6 +420,19 @@ On the Mac, the arsenal marketplace has auto-update on, so new plugins arrive by
 hand. So whenever a plugin is added, end the reply with an **"Add in Cowork:"** line naming exactly
 the new plugin(s) to install (Plugins, then Manage marketplaces, then Sync, then install those).
 
+## SEO prompt library: Arvow (reference, not installed)
+https://arvow.com/prompts: free, public prompts from Arvow (a **paid** SEO blog-writing service). No
+license, so open the page and use a prompt; don't copy them into this repo. Read a prompt in full
+before using it. **Skip any prompt that needs the Arvow API, Arvow templates or autoblog configs**
+(those need a paid Arvow account). Never sign up or buy backlinks. Use with openseo (free allowance)
+for data. Useful for the user's sites (portfolio, The Guilty Parties, book pages):
+- **SEO Council** (/prompts/seo-council): pressure-test a keyword or page; verdict: write, reshape, skip, fix, rewrite, kill.
+- **Technical SEO Audit** (/prompts/technical-seo): crawlability, indexing, headers, redirects, Core Web Vitals, mobile; prioritized fixes.
+- **AI Search Intent Extractor** (/prompts/ai-search-intent-extractor): the questions buyers ask ChatGPT/Claude/Perplexity before buying (e.g. book buyers).
+- **Money Page Architecture Framework** (/prompts/money-page-architecture-framework): plan the pages that sell (book pages, Buy on Amazon pages).
+- **design-dna** (/prompts/design-dna): extract a site's design language and re-skin it onto the user's brand (with Claude in Chrome); pairs with taste-skill, impeccable, unslop.
+- Also: 30 Day Claude Code SEO Plan, Backlinks/Content/Technical SEO, Guest Post Opportunity Finder (outreach drafts only, never send without the user's yes).
+
 ## Free apps on the Mac (not skills; Claude installs one only when the user asks)
 Install by downloading the official Mac file from the project's own site or
 GitHub releases page and dragging it to Applications (no Homebrew on this Mac).
