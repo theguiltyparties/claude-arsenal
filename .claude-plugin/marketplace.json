@@ -10,7 +10,7 @@
     {
       "name": "arsenal-guide",
       "source": "./plugins/arsenal-guide",
-      "version": "2.0.3",
+      "version": "2.1.0",
       "category": "productivity",
       "description": "Installs the whole arsenal and tells Claude what each tool does. Install this one plugin to get everything."
     },
@@ -240,6 +240,12 @@
       "source": "./plugins/blender-mcp",
       "version": "2.5.2",
       "description": "Claude builds 3D scenes in Blender (needs the free Blender app). Telemetry off."
+    },
+    {
+      "name": "earshot",
+      "source": "./plugins/earshot",
+      "version": "1.0.0",
+      "description": "Sound effects from words (foley, UI, ambience, film, motion, drums), from public-domain recordings, free to use."
     }
   ]
 }

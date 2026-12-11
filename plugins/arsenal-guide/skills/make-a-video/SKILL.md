@@ -28,7 +28,8 @@ Read the `my-toolkit` skill too (rules, voices, free-only, "The creation stack")
 | Assembly, formats, loudness, exports | **ffmpeg-skill** |
 
 ## 3. Sound design is the most important layer
-Layered SFX on every cut, move and text pop: AEJuice library, Pixabay, Freesound CC0, Sonniss.
+Layered SFX on every cut, move and text pop: **earshot** (custom SFX from words, free), AEJuice library,
+Pixabay, Freesound CC0, Sonniss, Openverse audio (commercial licenses only).
 Mix to the targets in documentary-motion-style.
 
 ## 4. Rules

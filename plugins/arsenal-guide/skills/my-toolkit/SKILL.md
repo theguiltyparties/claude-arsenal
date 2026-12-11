@@ -384,9 +384,10 @@ and motion graphics. Build with it:
 4. **Images and stills:** free-ai-kit (Real-ESRGAN upscales, rembg cut-outs,
    Depth Anything 2.5D parallax, RIFE slow motion), Upscayl, Photoshop via the
    Adobe connector, anatomy for explainer illustrations.
-5. **Sound design (the most important layer):** layered SFX from the AEJuice
-   library and free commercial sources (Pixabay, Freesound CC0, Sonniss GDC
-   bundles), edit-kit `video-broll-sound`, the mix targets in
+5. **Sound design (the most important layer):** **earshot** makes custom SFX
+   from words (whooshes, hits, foley, ambience, UI sounds; free, yours to use),
+   plus the AEJuice library and free commercial sources (Pixabay, Freesound CC0,
+   Sonniss GDC bundles, Openverse audio with a commercial license), edit-kit `video-broll-sound`, the mix targets in
    documentary-motion-style; VoiceStudio for voice.
 6. **AI clips only when a shot can't be built or filmed:** Wan 2.2 on Kaggle
    (free, no watermark), Dreamina's free daily credits.
@@ -419,6 +420,15 @@ On the Mac, the arsenal marketplace has auto-update on, so new plugins arrive by
 **Cowork does not install dependencies** (confirmed Dec 2026): there, each plugin is installed by
 hand. So whenever a plugin is added, end the reply with an **"Add in Cowork:"** line naming exactly
 the new plugin(s) to install (Plugins, then Manage marketplaces, then Sync, then install those).
+
+## Openverse: free openly licensed images and sounds (reference)
+Openverse (by WordPress) searches 800M+ openly licensed images and audio. The old openverse-api repo is
+archived (moved to WordPress/openverse); nothing to install. Use the free public search at
+https://openverse.org or the API (e.g. `https://api.openverse.org/v1/audio/?q=whoosh`, `/v1/images/?q=...`;
+anonymous use is rate-limited). **Check every result's license:** CC0 and Public Domain Mark are free for
+anything; CC BY and CC BY-SA are fine commercially **with credit** (keep the credit line); **never use NC
+(non-commercial) or ND (no-derivatives) items in the user's videos, ads or books.** Save the source URL and
+license next to each file used.
 
 ## SEO prompt library: Arvow (reference, not installed)
 https://arvow.com/prompts: free, public prompts from Arvow (a **paid** SEO blog-writing service). No

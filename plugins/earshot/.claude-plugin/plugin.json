@@ -1,0 +1,34 @@
+{
+  "name": "earshot",
+  "version": "1.0.0",
+  "description": "earshot by Leon Lin (https://github.com/Leonxlnx/earshot, MIT, copied at commit 7a7f7c5): sound effects from words (UI, foley, ambience, film, motion, drums), built from public-domain recordings, rendered on the Mac's CPU; every sound is yours to use. Needs the earshot program (see skills' setup note).",
+  "author": {
+    "name": "Leon Lin"
+  },
+  "homepage": "https://github.com/Leonxlnx/earshot",
+  "repository": "https://github.com/Leonxlnx/earshot",
+  "license": "MIT",
+  "keywords": [
+    "audio",
+    "sound",
+    "sound-effects",
+    "sound-design",
+    "procedural-audio",
+    "synthesis",
+    "game-audio",
+    "ui-sounds",
+    "audio-analysis",
+    "mcp"
+  ],
+  "mcpServers": {
+    "earshot": {
+      "command": "earshot",
+      "args": [
+        "mcp"
+      ],
+      "env": {
+        "EARSHOT_THREADS": "3"
+      }
+    }
+  }
+}
