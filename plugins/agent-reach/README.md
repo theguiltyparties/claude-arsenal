@@ -1,4 +1,6 @@
 # agent-reach
 
-By EdisonChenAI. Source: https://github.com/EdisonChenAI/agent-reach (commit fc4a1c7). License: MIT (see LICENSE).
-Copied unchanged. Arsenal rule: read-only use. Never log in with cookies, never post or comment.
+Official Agent Reach by Panniantong: https://github.com/Panniantong/Agent-Reach (commit 8d9ecc1). MIT
+license (see LICENSE). This plugin carries the project's English skill and its references. The
+`agent-reach` program itself installs from GitHub with uv; see skills/agent-reach/SETUP.md. It is
+read-only: it searches and reads YouTube transcripts, Reddit, X, GitHub, RSS and web pages, and never posts.

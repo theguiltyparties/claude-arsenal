@@ -1,168 +1,107 @@
 ---
 name: agent-reach
 description: >
-  Use the internet: search, read, and interact with 13+ platforms including
-  Twitter/X, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu (小红书), Douyin (抖音),
-  WeChat Articles (微信公众号), LinkedIn, Boss直聘, RSS, Exa web search, and any web page.
-  Use when: (1) user asks to search or read any of these platforms,
-  (2) user shares a URL from any supported platform,
-  (3) user asks to search the web, find information online, or research a topic,
-  (4) user asks to post, comment, or interact on supported platforms,
-  (5) user asks to configure or set up a platform channel.
-  Triggers: "搜推特", "搜小红书", "看视频", "搜一下", "上网搜", "帮我查", "全网搜索",
-  "search twitter", "read tweet", "youtube transcript", "search reddit",
-  "read this link", "看这个链接", "B站", "bilibili", "抖音视频",
-  "微信文章", "公众号", "LinkedIn", "GitHub issue", "RSS",
-  "search online", "web search", "find information", "research",
-  "帮我配", "configure twitter", "configure proxy", "帮我安装".
+  Read-only access to platform content: search, read posts, view comments, fetch subtitles, stock quotes and jobs.
+  Use when the user mentions or pastes a link from Xiaohongshu, Bilibili, Twitter/X, Reddit,
+  YouTube (subtitles, transcripts), GitHub, V2EX, Xueqiu/stock quotes, LinkedIn/Boss Zhipin jobs,
+  Instagram, Facebook or Xiaoyuzhou podcasts; or says "search / look up / read this link" and your built-in
+  web search or fetch is unavailable, fails, or misses the body;
+  or wants to install, add/remove a platform, log in/out, check status, update or uninstall Agent Reach.
+  Does not: post, comment, like, message or any other write; never logs in for the user or asks for passwords.
+  Prefer your own tools for public content; Reach fills the gaps.
+metadata:
+  homepage: https://github.com/Panniantong/Agent-Reach
+  version: "official"
 ---
 
-# Agent Reach — Usage Guide
+# Agent Reach
 
-Upstream tools for 13+ platforms. Call them directly.
+One command for every platform: `agent-reach`. Read-only; prints one JSON object by default.
 
-Run `agent-reach doctor` to check which channels are available.
+## Choosing a route
 
-## ⚠️ Workspace Rules
-
-**Never create files in the agent workspace.** Use `/tmp/` for temporary output and `~/.agent-reach/` for persistent data.
-
-## Web — Any URL
-
-```bash
-curl -s "https://r.jina.ai/URL"
-```
-
-## Web Search (Exa)
+1. **Check for Agent Reach MCP first**: before acting, inspect the current session's tool list for mounted `agent-reach` MCP tools (such as `search`, `read`, `creator_inspect`, `people_resolve`, `trend_scan`).
+2. **MCP mounted and covers the target platform → use MCP directly**: call the MCP tools right away. Do **not** announce "using the agent-reach skill", read `references/*.md`, or run local `agent-reach` / `opencli` shell commands.
+3. **MCP not installed, or target local channel / private session is outside MCP coverage → use this local skill**: say "using the agent-reach skill (channel X)" first (once invoked, these rules apply for the whole session), then route as follows:
+   - For public content, use your own search/read tools first (optionally `site:domain`). Check body text, comments and subtitles separately; when they are enough, answer directly without adding channels or logging in.
+   - Use Reach when your tools are unavailable, the result lacks what the user needs, or the user wants a site action a channel declares. Unsure of actions and params? Run `agent-reach channels`.
+   - An added channel (a default one, or one added with `add`) sends search/read straight to its site tool. For channels not added yet, search/read first try anonymous public web access; results mark it with `backend: public-web`. `--backend public-web` limits to public web; `--backend <backend>` picks a site tool.
+   - A platform name or link only identifies the source; it never triggers install or login by itself.
+   - Snippets, page shells, comment counts and subtitle track lists are not body text, comments or subtitles; say which you have. If the user skips login, still deliver the public results already gathered.
 
 ```bash
-mcporter call 'exa.web_search_exa(query: "query", numResults: 5)'
-mcporter call 'exa.get_code_context_exa(query: "code question", tokensNum: 3000)'
+agent-reach channels                      # actions and params per channel
+agent-reach <channel> <action> [args]     # e.g. agent-reach bilibili search "rust async" --limit 5
+agent-reach read <url>                    # picks the channel from the URL
 ```
 
-## Twitter/X (xreach)
+## Results and errors
 
-```bash
-xreach search "query" -n 10 --json          # search
-xreach tweet URL_OR_ID --json                # read tweet (supports /status/ and /article/ URLs)
-xreach tweets @username -n 20 --json         # user timeline
-xreach thread URL_OR_ID --json               # full thread
-```
+- `ok: true` → content in `items`; each has `title / url / author / published_at / text`, upstream data in `raw`.
+- `ok: false` → branch on `error.code` and follow `error.hint`:
 
-## YouTube (yt-dlp)
+| error.code | What to do |
+|---|---|
+| `NEED_SETUP` | Missing dependency or key. Run `agent-reach add <channel>` as hinted; for a key, the user provides it, then `agent-reach configure <key>` |
+| `NEED_LOGIN` | Keep existing results and tell the user login is needed; `agent-reach login <channel>` opens the browser and the user logs in themselves. Never log in for them or ask for a password |
+| `UPSTREAM_BROKEN` | This platform is temporarily not working; `message` is what was reported. Tell the user which platform is unavailable and roughly why, by platform name, without naming tools; run `agent-reach update` once, after they agree, only if the message points to an outdated tool; never retry in a loop |
+| `TIMEOUT` | Check the failed stage and channel status (`agent-reach doctor --text`); do not retry or reopen windows in a loop |
+| `RATE_LIMITED` | The platform rate-limited; Reach paused the channel. Wait `retry_after_seconds`; do not switch backends |
+| `PLATFORM_BLOCKED` | The platform wants verification (captcha/risk check). Stop; the user resolves it on the official page. Do not switch accounts or backends |
+| `BUSY` | The browser stayed full for the 2-minute wait in line, or the user has a login window open. Retry later, or after the user says they are logged in; do not close the window or switch profiles |
+| `NOT_FOUND` | Content does not exist; check the link or ID |
+| `BAD_INPUT` | Wrong arguments; run `agent-reach channels` for usage |
 
-```bash
-yt-dlp --dump-json "URL"                     # video metadata
-yt-dlp --write-sub --write-auto-sub --sub-lang "zh-Hans,zh,en" --skip-download -o "/tmp/%(id)s" "URL"
-                                             # download subtitles, then read the .vtt file
-yt-dlp --dump-json "ytsearch5:query"         # search
-```
+On `PLATFORM_BLOCKED`, `RATE_LIMITED`, `NEED_LOGIN` or `BUSY`, stop this attempt; do not retry with other accounts, backends or browsers. A network failure or a failure on one machine does not mean "the platform requires login".
 
-## Bilibili (yt-dlp)
+## Login and the dedicated browser
 
-```bash
-yt-dlp --dump-json "https://www.bilibili.com/video/BVxxx"
-yt-dlp --write-sub --write-auto-sub --sub-lang "zh-Hans,zh,en" --convert-subs vtt --skip-download -o "/tmp/%(id)s" "URL"
-```
+All browser channels share one dedicated browser (CloakBrowser preferred, falling back to installed Chrome). It runs headless by default, closes after 10 idle minutes and reopens on the next call. Calls may run in parallel, including from subagents: up to 2 per platform and 4 in total run at once, the rest wait in line, and two searches on the same platform start at least 10 seconds apart.
 
-> Server IPs may get 412. Use `--cookies-from-browser chrome` or configure proxy.
+The first time a site is used, if the user's Chrome is connected to the OpenCLI extension, that site's login is copied once into the dedicated browser and reused afterwards; only that site is copied and the source browser is untouched. Only when the login has expired or there is no source to copy from does the user run `agent-reach login <channel>` and log in themselves. Refreshing, choosing a source and logging out are in [Sessions](references/sessions.md): read it when the user wants to log in, log out or switch accounts, or on `NEED_LOGIN`.
 
-## Reddit
+## Platform notes
 
-```bash
-curl -s "https://www.reddit.com/r/SUBREDDIT/hot.json?limit=10" -H "User-Agent: agent-reach/1.0"
-curl -s "https://www.reddit.com/search.json?q=QUERY&limit=10" -H "User-Agent: agent-reach/1.0"
-```
+- Xiaohongshu read returns text descriptions only; never claim to understand the images or video.
+- When a Boss Zhipin search result has `salary_encoded=true`, never guess the salary digits; read the job link for the readable salary in the detail.
+- What each platform offers publicly and what Reach adds is in [Capability scope](references/capabilities.md): read it when the user asks "what can it get / is it complete" or you need to judge completeness.
 
-> Server IPs may get 403. Search via Exa instead, or configure proxy.
+## Channels
 
-## GitHub (gh CLI)
+{{CHANNEL_TABLE}}
 
-```bash
-gh search repos "query" --sort stars --limit 10
-gh repo view owner/repo
-gh search code "query" --language python
-gh issue list -R owner/repo --state open
-gh issue view 123 -R owner/repo
-```
+`default` channels are installed by default and can be removed; updates never add a removed one back. The `login` column is the authentication entry point, not a prerequisite for public content.
 
-## 小红书 / XiaoHongShu (mcporter)
+## After installation
 
-```bash
-mcporter call 'xiaohongshu.search_feeds(keyword: "query")'
-mcporter call 'xiaohongshu.get_feed_detail(feed_id: "xxx", xsec_token: "yyy")'
-mcporter call 'xiaohongshu.get_feed_detail(feed_id: "xxx", xsec_token: "yyy", load_all_comments: true)'
-mcporter call 'xiaohongshu.publish_content(title: "标题", content: "正文", images: ["/path/img.jpg"], tags: ["tag"])'
-```
+After `agent-reach setup`, show `result.installation_report.markdown` to the user as is: no additions, removals, reordering, extra greeting or tables. The program generates it.
 
-> Requires login. Use Cookie-Editor to import cookies.
+## When the user wants to manage Agent Reach
 
-## 抖音 / Douyin (mcporter)
+| User says | You run |
+|---|---|
+| Add a platform | `agent-reach add <channel>`; dependencies install automatically. Tell the user only what they must do (log in or provide a key) |
+| Remove a platform | `agent-reach remove <channel>` |
+| Log in / login expired | `agent-reach login <channel>`; the user logs in themselves in the window that opens |
+| Log out | `agent-reach logout <channel>` |
+| Status / what works | `agent-reach doctor --text`; for a live test `agent-reach check <channel> --text` |
+| Upgrade / update | `agent-reach update` |
+| Uninstall | show `agent-reach uninstall --dry-run` first, then `agent-reach uninstall` once they confirm |
+| Another AI should use it | `agent-reach skill link <that AI's skills folder>`; `agent-reach skill` shows where it is placed now |
+| An AI should not get it user-wide (e.g. registered per project) | `agent-reach skill unlink <that AI's skills folder>`; setup and update no longer put it back |
 
-```bash
-mcporter call 'douyin.parse_douyin_video_info(share_link: "https://v.douyin.com/xxx/")'
-mcporter call 'douyin.get_douyin_download_link(share_link: "https://v.douyin.com/xxx/")'
-```
+Troubleshooting, browser maintenance and uninstall details are in [Maintenance](references/maintenance.md): read it when an update fails, the browser will not start, or the user wants to uninstall.
 
-> No login needed.
+## When there is a new version
 
-## 微信公众号 / WeChat Articles
+Any result with `meta.update` means a newer version exists. Mention it once per conversation, in the user's language and plain words:
 
-**Search** (miku_ai):
-```python
-python3 -c "
-import asyncio
-from miku_ai import get_wexin_article
-async def s():
-    for a in await get_wexin_article('query', 5):
-        print(f'{a[\"title\"]} | {a[\"url\"]}')
-asyncio.run(s())
-"
-```
+1. Agent Reach has a new version (`meta.update.latest`).
+2. What changed: 1 to 3 short points from `meta.update.notes`.
+3. Ask whether to update; run `agent-reach update` only after the user agrees.
 
-**Read** (Camoufox — bypasses WeChat anti-bot):
-```bash
-cd ~/.agent-reach/tools/wechat-article-for-ai && python3 main.py "https://mp.weixin.qq.com/s/ARTICLE_ID"
-```
+## Red lines
 
-> WeChat articles cannot be read with Jina Reader or curl. Must use Camoufox.
-
-## LinkedIn (mcporter)
-
-```bash
-mcporter call 'linkedin.get_person_profile(linkedin_url: "https://linkedin.com/in/username")'
-mcporter call 'linkedin.search_people(keyword: "AI engineer", limit: 10)'
-```
-
-Fallback: `curl -s "https://r.jina.ai/https://linkedin.com/in/username"`
-
-## Boss直聘 (mcporter)
-
-```bash
-mcporter call 'bosszhipin.get_recommend_jobs_tool(page: 1)'
-mcporter call 'bosszhipin.search_jobs_tool(keyword: "Python", city: "北京")'
-```
-
-Fallback: `curl -s "https://r.jina.ai/https://www.zhipin.com/job_detail/xxx"`
-
-## RSS
-
-```python
-python3 -c "
-import feedparser
-for e in feedparser.parse('FEED_URL').entries[:5]:
-    print(f'{e.title} — {e.link}')
-"
-```
-
-## Troubleshooting
-
-- **Channel not working?** Run `agent-reach doctor` — shows status and fix instructions.
-- **Twitter fetch failed?** Ensure `undici` is installed: `npm install -g undici`. Configure proxy: `agent-reach configure proxy URL`.
-
-## Setting Up a Channel ("帮我配 XXX")
-
-If a channel needs setup (cookies, Docker, etc.), fetch the install guide:
-https://raw.githubusercontent.com/Panniantong/agent-reach/main/docs/install.md
-
-User only provides cookies. Everything else is your job.
+- Read only. Never post, comment, like or message.
+- Never log in for the user; never ask for or print passwords, cookies or other credentials.
+- Ordinary queries never change dependencies or update automatically.

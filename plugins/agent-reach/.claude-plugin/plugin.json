@@ -1,8 +1,11 @@
 {
   "name": "agent-reach",
-  "version": "1.0.0",
-  "description": "Lets Claude read and search the web, YouTube transcripts, Reddit, GitHub, RSS and more. By EdisonChenAI, https://github.com/EdisonChenAI/agent-reach, MIT. Copied at commit fc4a1c7.",
-  "author": { "name": "EdisonChenAI", "url": "https://github.com/EdisonChenAI" },
-  "homepage": "https://github.com/EdisonChenAI/agent-reach",
+  "version": "2.0.0",
+  "description": "Official Agent Reach (Panniantong/Agent-Reach, MIT, 119K stars): read-only search and reading of YouTube transcripts, Reddit, X, GitHub, RSS and web pages. Copied at commit 8d9ecc1.",
+  "author": {
+    "name": "Panniantong",
+    "url": "https://github.com/Panniantong"
+  },
+  "homepage": "https://github.com/Panniantong/Agent-Reach",
   "license": "MIT"
 }

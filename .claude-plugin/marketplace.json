@@ -10,7 +10,7 @@
     {
       "name": "arsenal-guide",
       "source": "./plugins/arsenal-guide",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "category": "productivity",
       "description": "Installs the whole arsenal and tells Claude what each tool does. Install this one plugin to get everything."
     },
@@ -190,8 +190,8 @@
     {
       "name": "agent-reach",
       "source": "./plugins/agent-reach",
-      "version": "1.0.0",
-      "description": "Lets Claude read and search the web, YouTube transcripts, Reddit, GitHub and RSS. Read-only use. By EdisonChenAI, MIT."
+      "version": "2.0.0",
+      "description": "Official Agent Reach: read-only search and reading of YouTube transcripts, Reddit, X, GitHub, RSS and web pages."
     },
     {
       "name": "hyperframes",
