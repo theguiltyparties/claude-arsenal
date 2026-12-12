@@ -335,7 +335,6 @@ button linked to its own Amazon page, until the user sets up another store.
 | Explainer illustrations of machines and systems | **anatomy** |
 | Instagram (Reels, captions, carousels, plans, DMs) | **instagram-agent** (plus social-kit) |
 | YouTube (scripts, titles + thumbnails, retention, Shorts, SEO) | **youtube-agent** (plus social-kit) |
-| Writing code | **ponytail** (only if installed) |
 | Polish or critique an existing design | **impeccable** (`/impeccable polish`, `audit`, `critique`) |
 | Website or app looks AI-made ("slop") | **unslop** (`/unslop`): audits first, proposes a direction, then fixes spacing, color, icons, copy, type, layout, details, visuals, motion. Free only: never use its paid image generation (fal, Replicate, OpenAI images); Higgsfield is allowed |
 | Turn a book or document I own into a skill I can ask questions | **book-to-skill** (`/book-to-skill ~/path/book.pdf`). Then ask `/the-book-name <question>`. Only on files the user owns (their own books, books they bought). **Never set up its "search" mode (libgen-mcp): it pulls pirated books.** On this Intel Mac use the free extractors `pip3 install pypdf ebooklib beautifulsoup4 python-docx`; skip `docling` (too heavy) and `pdftotext` (needs Homebrew). Use only the official virgiliojr94 version, never the fake Leutenegger copy |
@@ -412,8 +411,10 @@ Tools to know (not plugins; Claude installs on the Mac when needed):
 - **awesome-claude-video-skills** (zhuyansen): a catalog of 180 video repos, security-graded. Use it to find more tools; check license and cost before adding any.
 - **MotionClone** (LPengYang, ICLR 2025): AI motion transfer research code. **Needs an NVIDIA GPU: can't run on this iMac**; possible on Kaggle's free GPUs. For copying a reference's motion as graphics, use HyperFrames `reverse-any-video` instead.
 
+- **ponytail was removed from the arsenal (user, Dec 12 2026).** Don't re-add or suggest it.
+
 ## Keeping the arsenal installed (rule for whoever edits this repo)
-arsenal-guide lists every arsenal plugin (except ponytail) as a dependency, so installing or updating
+arsenal-guide lists every arsenal plugin as a dependency, so installing or updating
 arsenal-guide installs everything. **Whenever a plugin is added to the arsenal, add its name to
 `dependencies` in plugins/arsenal-guide/.claude-plugin/plugin.json and bump arsenal-guide's version.**
 On the Mac, the arsenal marketplace has auto-update on, so new plugins arrive by themselves.

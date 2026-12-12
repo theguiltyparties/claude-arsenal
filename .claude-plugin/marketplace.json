@@ -10,7 +10,7 @@
     {
       "name": "arsenal-guide",
       "source": "./plugins/arsenal-guide",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "category": "productivity",
       "description": "Installs the whole arsenal and tells Claude what each tool does. Install this one plugin to get everything."
     },
@@ -167,13 +167,6 @@
       "version": "1.0.0",
       "category": "marketing",
       "description": "11 YouTube skills: scripts from scored hooks, title + thumbnail linter, edit decision list, retention reader, Shorts cutter, chapters, SEO, comments, plan, audit, virality engine."
-    },
-    {
-      "name": "ponytail",
-      "source": "./plugins/ponytail",
-      "version": "5.3.3",
-      "category": "development",
-      "description": "Ponytail: lazy-senior-dev coding mode (simplest code that works). For coding projects only; its hooks log a task row after every turn."
     },
     {
       "name": "unslop",

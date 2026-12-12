@@ -155,10 +155,6 @@ machines and systems. Needs Node.js 20.10+ and Chrome.
 Jakeschincariol (MIT): 13 Instagram skills and 11 YouTube skills (hooks,
 captions, scripts, titles and thumbnails, retention, Shorts, plans, audits).
 
-### `ponytail`
-DietrichGebert/ponytail (MIT): simplest-code mode for coding projects. Its
-hooks log a row per turn to `~/.config/ponytail`. Install only if you code.
-
 ### `task-observer`
 "One Skill to Rule Them All" by Eoghan Henn / [rebelytics.com](https://rebelytics.com)
 (copied from jonbobo212/task-observer; canonical source
@@ -256,7 +252,6 @@ Skills are copied unchanged from these upstream repos:
 | wheresryan22/anatomy | 1482e84 | MIT |
 | Jakeschincariol/instagram-agent-skill | d03c56b | MIT |
 | Jakeschincariol/youtube-agent-skill | a2feb21 | MIT |
-| DietrichGebert/ponytail | ebd8654 | MIT |
 | Task Observer (jonbobo212/task-observer; rebelytics) | 281f134 | CC BY 4.0 (credit Eoghan Henn) |
 | HKUDS/CLI-Anything (cli-hub-meta-skill and plugin copied) | 34f5195 | Apache-2.0 |
 
