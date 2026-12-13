@@ -21,6 +21,15 @@ light.**
    (motion-kit) for the product hero, light sweeps, type and end card.
    free-ai-kit for upscaling (Real-ESRGAN) and slow motion (RIFE). FFmpeg only
    for conform, assembly, loudness and exports.
+3b. **Frame lock before ANY video (user rule, Dec 2026).** For AI-built shots, make an
+   exact still for every shot first: the locked actress, the correct product label,
+   framing, lens and f-stop, depth of field. Show them as one labeled frame sheet
+   (shot number, time, what changed) and get the user's OK on each frame. Only then
+   animate. Before showing: compare every face side by side with the actress lock,
+   zoom-check every label and every word on screen. Never pass an off-model frame
+   as a reference image (the generator copies that face); faces come from the lock
+   photos only, the scene is described in words. These spots are portfolio pieces:
+   top shelf or it doesn't ship.
 4. **Fast DRAFT of the whole spot first** (half resolution, draft quality,
    motion blur off), harsh self-QA (section 8),
    then the full render.
