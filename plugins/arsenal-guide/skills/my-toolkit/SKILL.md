@@ -157,7 +157,12 @@ button linked to its own Amazon page, until the user sets up another store.
 - OpenSEO project: "Guilty Parties Publishers" (US English).
 
 ## Ongoing projects (in ~/ClaudeWork; originals stay in ~/Downloads)
-- **MOX is ON HOLD** (user's decision). Don't work on it unless the user asks.
+- **MOX is ACTIVE** (user, Dec 14 2026). **Episode 01 must be redone**: the
+  style is not high-level, high-end yet. Treat the current rev11 as a
+  reference to beat, not a base to patch. Start the new look with
+  **explainer-video** (pick its high-end documentary styles), measured against
+  motion-kit documentary-motion-style. The voice, fact-check and sound rules
+  below still apply. Show the user a short preview before building the rest.
 - **MOX** (`~/ClaudeWork/MOX`, from `~/Downloads/_MOX`): MOX International
   "STORY BOLD" history shorts. Episode 01 "The Man Who Survived Two Atomic
   Bombs" (Tsutomu Yamaguchi), 2-minute vertical. Follow its fact-check rules.

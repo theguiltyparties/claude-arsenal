@@ -1,6 +1,6 @@
 {
   "name": "arsenal-guide",
-  "version": "2.1.3",
+  "version": "2.1.4",
   "description": "The user's arsenal: tells Claude what tools exist and how to use them, and installs every arsenal plugin with it, so new tools arrive with each update.",
   "dependencies": [
     "task-observer",
