@@ -10,7 +10,7 @@
     {
       "name": "arsenal-guide",
       "source": "./plugins/arsenal-guide",
-      "version": "2.1.4",
+      "version": "2.1.5",
       "category": "productivity",
       "description": "Installs the whole arsenal and tells Claude what each tool does. Install this one plugin to get everything."
     },
@@ -251,6 +251,12 @@
       "source": "./plugins/explainer-video",
       "version": "4.0.0",
       "description": "132 code-drawn explainer styles (Vox, Kurzgesagt, Fern, 3Blue1Brown...) rendered locally as 1080p MP4, $0."
+    },
+    {
+      "name": "craft-anything",
+      "source": "./plugins/craft-anything",
+      "version": "0.1.0",
+      "description": "Study a website, app or game and have Claude Code build your own version (free app; uses your Claude usage)."
     }
   ]
 }

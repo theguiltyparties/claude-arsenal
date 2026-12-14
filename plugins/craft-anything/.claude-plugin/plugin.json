@@ -1,0 +1,8 @@
+{
+  "name": "craft-anything",
+  "version": "0.1.0",
+  "description": "Craft Anything by ArtCraft (https://github.com/storytold/craft-anything, MIT or Apache-2.0, skill copied at commit ad20226): studies a website, app or game and has Claude Code build your own version, then checks how alike it is. Free app; the building uses your Claude plan usage.",
+  "homepage": "https://github.com/storytold/craft-anything",
+  "repository": "https://github.com/storytold/craft-anything",
+  "license": "MIT OR Apache-2.0"
+}
