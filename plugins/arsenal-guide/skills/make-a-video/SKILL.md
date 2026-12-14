@@ -17,6 +17,7 @@ Read the `my-toolkit` skill too (rules, voices, free-only, "The creation stack")
 |---|---|
 | Motion graphics, kinetic type, title cards, animated captions, product/brand spots | **hyperframes** (+ **gsap-skills** for the animation) or **Remotion** (motion-kit). Either is fine; HyperFrames is HTML + GSAP, Remotion is React. |
 | Copy a reference video's motion/graphics style | **hyperframes: reverse-any-video**, then restyle |
+| Explainer, documentary or history video in a famous channel's style (Vox, Kurzgesagt, Fern, 3Blue1Brown, Johnny Harris...): MOX-type work | **explainer-video** (132 ready styles; `npm install` in the plugin folder first; voice via VoiceStudio) |
 | Explainers, animated charts, infographics, lower thirds, B-roll for talking heads | **motion-skills** |
 | Raw talking-head phone take to a finished vertical reel | **ghost-editor** (or edit-kit `make-my-video` for the full six-job pipeline) |
 | Long video to several shorts with captions | **shorts-maker** |

@@ -10,7 +10,7 @@
     {
       "name": "arsenal-guide",
       "source": "./plugins/arsenal-guide",
-      "version": "2.1.2",
+      "version": "2.1.3",
       "category": "productivity",
       "description": "Installs the whole arsenal and tells Claude what each tool does. Install this one plugin to get everything."
     },
@@ -245,6 +245,12 @@
       "source": "./plugins/video-download",
       "version": "1.0.0",
       "description": "Download videos, audio and subtitles with yt-dlp, for references and the user's own videos."
+    },
+    {
+      "name": "explainer-video",
+      "source": "./plugins/explainer-video",
+      "version": "4.0.0",
+      "description": "132 code-drawn explainer styles (Vox, Kurzgesagt, Fern, 3Blue1Brown...) rendered locally as 1080p MP4, $0."
     }
   ]
 }

@@ -1,0 +1,13 @@
+{
+  "name": "explainer-video",
+  "version": "4.0.0",
+  "description": "Explainer Video by Crazy Mei (https://github.com/doorlessai/explainer-video, MIT, copied at commit 785e616): 132 code-drawn explainer styles inspired by Vox, Kurzgesagt, Fern, 3Blue1Brown, Johnny Harris and more; renders 1080p MP4 locally at $0.",
+  "author": {
+    "name": "Crazy Mei (@CrazyKaomei)",
+    "url": "https://github.com/kaomei"
+  },
+  "homepage": "https://github.com/doorlessai/explainer-video",
+  "repository": "https://github.com/doorlessai/explainer-video",
+  "license": "MIT",
+  "skills": "./skills/"
+}

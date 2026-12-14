@@ -402,6 +402,7 @@ Installable plugins (Claude Code / Cowork):
 | **shorts-maker** (Claude Shorts) | Long video to vertical shorts: AI picks segments, Remotion animated captions, face tracking | Uses faster-whisper on CPU here (no NVIDIA): slow but works. Free Python packages only |
 | **ghost-editor** | Raw talking-head phone take to finished vertical reel: best takes, pause trims, captions, motion scenes, SFX, B-roll; 19 styles | Voices: VoiceStudio, **not** its ElevenLabs route. Its Gemini B-roll/analysis needs a Gemini API key: free tier only, ask first |
 | **threejs-skills** | Three.js 3D scenes: lighting, materials, shaders, animation, post-processing | Free; for 3D graphics in Remotion/HyperFrames/web |
+| **explainer-video** (Crazy Mei) | 132 code-drawn explainer styles inspired by Vox, Kurzgesagt, Fern, 3Blue1Brown, Johnny Harris; renders 1080p MP4 with captions, Foley and -14 LUFS locally. **First stop for MOX-type documentary explainers** | Free; run `npm install` in its plugin folder first. Use VoiceStudio for narration instead of its online edge-tts |
 
 Tools to know (not plugins; Claude installs on the Mac when needed):
 - **Blender MCP** (now the **blender-mcp** plugin, GPL-3): Claude builds 3D scenes in Blender. One-time setup with its `blender-setup` skill: the free Blender app (Intel Mac build), uv, and its add-on. Telemetry is off in the plugin; never tick its consent box. Until Blender is installed, its tools show "can't connect": that's expected.
