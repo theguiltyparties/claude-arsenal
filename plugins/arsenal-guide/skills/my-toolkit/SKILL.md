@@ -406,7 +406,7 @@ Installable plugins (Claude Code / Cowork):
 Tools to know (not plugins; Claude installs on the Mac when needed):
 - **Blender MCP** (now the **blender-mcp** plugin, GPL-3): Claude builds 3D scenes in Blender. One-time setup with its `blender-setup` skill: the free Blender app (Intel Mac build), uv, and its add-on. Telemetry is off in the plugin; never tick its consent box. Until Blender is installed, its tools show "can't connect": that's expected.
 - **Whisper** (openai/whisper): speech-to-text. Already covered locally (whisper.cpp / faster-whisper in edit-kit, VoiceStudio transcribe).
-- **yt-dlp**: downloads video/subtitles; already used by video-eyes and agent-reach. Only for references the user may use, never to re-upload others' work.
+- **yt-dlp**: now the **video-download** plugin (skill). Downloads video, audio, thumbnails and subtitles; for references and the user's own videos only, never re-uploading others' work.
 - **Remotion** and **ffmpeg-skill**: already in the arsenal (motion-kit, ffmpeg-skill).
 - **awesome-claude-video-skills** (zhuyansen): a catalog of 180 video repos, security-graded. Use it to find more tools; check license and cost before adding any.
 - **MotionClone** (LPengYang, ICLR 2025): AI motion transfer research code. **Needs an NVIDIA GPU: can't run on this iMac**; possible on Kaggle's free GPUs. For copying a reference's motion as graphics, use HyperFrames `reverse-any-video` instead.

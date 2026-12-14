@@ -1,0 +1,5 @@
+{
+  "name": "video-download",
+  "version": "1.0.0",
+  "description": "Download videos, audio and subtitles from YouTube and 1,000+ sites with yt-dlp (https://github.com/yt-dlp/yt-dlp, Unlicense/public domain), for references and the user's own content."
+}

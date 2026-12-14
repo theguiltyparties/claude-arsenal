@@ -10,7 +10,7 @@
     {
       "name": "arsenal-guide",
       "source": "./plugins/arsenal-guide",
-      "version": "2.1.1",
+      "version": "2.1.2",
       "category": "productivity",
       "description": "Installs the whole arsenal and tells Claude what each tool does. Install this one plugin to get everything."
     },
@@ -239,6 +239,12 @@
       "source": "./plugins/earshot",
       "version": "1.0.0",
       "description": "Sound effects from words (foley, UI, ambience, film, motion, drums), from public-domain recordings, free to use."
+    },
+    {
+      "name": "video-download",
+      "source": "./plugins/video-download",
+      "version": "1.0.0",
+      "description": "Download videos, audio and subtitles with yt-dlp, for references and the user's own videos."
     }
   ]
 }
