@@ -10,7 +10,7 @@
     {
       "name": "arsenal-guide",
       "source": "./plugins/arsenal-guide",
-      "version": "2.1.7",
+      "version": "2.1.8",
       "category": "productivity",
       "description": "Installs the whole arsenal and tells Claude what each tool does. Install this one plugin to get everything."
     },
@@ -263,6 +263,12 @@
       "source": "./plugins/paid-ads",
       "version": "3.0.0",
       "description": "Competitor ad spy (public Meta Ad Library, Google Ads Transparency) plus ad planning and audits for 12 platforms."
+    },
+    {
+      "name": "footprint-cleanup",
+      "source": "./plugins/footprint-cleanup",
+      "version": "0.1.0",
+      "description": "Free removal of your own personal info from people-search sites and Google, plus cleanup of what shows for your name."
     }
   ]
 }

@@ -1,0 +1,6 @@
+{
+  "name": "footprint-cleanup",
+  "version": "0.1.0",
+  "description": "Free digital footprint removal and repair for the user's own name: Google Results about you, California DROP, manual data-broker opt-outs, and fixing what shows up for their name and pen names. Runs in the user's own browser on the Mac.",
+  "license": "MIT"
+}
