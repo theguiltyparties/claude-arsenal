@@ -10,7 +10,7 @@
     {
       "name": "arsenal-guide",
       "source": "./plugins/arsenal-guide",
-      "version": "2.1.6",
+      "version": "2.1.7",
       "category": "productivity",
       "description": "Installs the whole arsenal and tells Claude what each tool does. Install this one plugin to get everything."
     },
@@ -257,6 +257,12 @@
       "source": "./plugins/craft-anything",
       "version": "0.1.0",
       "description": "Study a website, app or game and have Claude Code build your own version (free app; uses your Claude usage)."
+    },
+    {
+      "name": "paid-ads",
+      "source": "./plugins/paid-ads",
+      "version": "3.0.0",
+      "description": "Competitor ad spy (public Meta Ad Library, Google Ads Transparency) plus ad planning and audits for 12 platforms."
     }
   ]
 }

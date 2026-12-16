@@ -1,0 +1,42 @@
+{
+  "name": "paid-ads",
+  "version": "3.0.0",
+  "description": "Ad research and planning for 12 platforms by AgriciDaniel (https://github.com/AgriciDaniel/claude-ads, MIT, copied at commit c2b4bd3). Includes ads-competitor: reads competitors' ads from the public Meta Ad Library and Google Ads Transparency, read-only.",
+  "author": {
+    "name": "AgriciDaniel",
+    "url": "https://github.com/AgriciDaniel"
+  },
+  "homepage": "https://agricidaniel.com/blog/claude-code-ad-agency",
+  "repository": "https://github.com/AgriciDaniel/claude-ads",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "advertising-audit",
+    "paid-advertising",
+    "google-ads",
+    "meta-ads",
+    "linkedin-ads",
+    "tiktok-ads",
+    "microsoft-ads",
+    "apple-ads",
+    "amazon-ads",
+    "youtube-ads",
+    "reddit-ads",
+    "pinterest-ads",
+    "snapchat-ads",
+    "x-ads",
+    "attribution",
+    "server-side-tracking",
+    "retail-media",
+    "ppc",
+    "ad-optimization",
+    "creative-generation",
+    "claude-code-skill",
+    "codex-cli",
+    "cursor",
+    "multi-host"
+  ],
+  "skills": [
+    "./skills/"
+  ]
+}
